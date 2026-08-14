@@ -1,0 +1,1001 @@
+Order_ID,Order_Date,City,Food_Type,Customer_Age,Order_Value,Delivery_Time_Min,Restaurant_Rating,Distance_KM,Payment_Method,Discount,Order_Status,Final_Amount
+FD10001,2025-01-01,Surat,Thali,29,1074.43,73,2.9,10.0,Cash,15,Delivered,913.27
+FD10002,2025-01-02,Bengaluru,Dessert,33,972.91,18,4.2,15.0,Wallet,3,Cancelled,943.72
+FD10003,2025-01-03,Pune,Pizza,41,993.8,54,3.0,7.1,UPI,11,Delivered,884.48
+FD10004,2025-01-04,Surat,Pizza,36,435.87,17,3.5,5.6,Wallet,28,Delivered,313.83
+FD10005,2025-01-05,Delhi,Pizza,25,441.05,43,4.7,6.3,Cash,6,Cancelled,414.59
+FD10006,2025-01-06,Vadodara,Chinese,48,424.71,55,3.0,2.2,UPI,13,Cancelled,369.5
+FD10007,2025-01-07,Pune,South Indian,38,359.78,43,3.8,13.3,Wallet,22,Delivered,280.63
+FD10008,2025-01-08,Pune,Chinese,34,1024.9,48,3.5,6.5,Wallet,11,Delivered,912.16
+FD10009,2025-01-09,Surat,South Indian,40,1290.26,48,2.5,6.1,Cash,2,Delivered,1264.45
+FD10010,2025-01-10,Mumbai,Sandwich,54,1119.56,42,4.5,10.1,Wallet,4,Delivered,1074.78
+FD10011,2025-01-11,Delhi,Chinese,33,1213.09,27,2.7,6.9,Cash,16,Delivered,1019.0
+FD10012,2025-01-12,Surat,Chinese,23,678.62,29,3.7,9.9,Card,25,Delivered,508.96
+FD10013,2025-01-13,Delhi,Thali,25,1022.62,74,3.9,1.4,Cash,9,Delivered,930.58
+FD10014,2025-01-14,Delhi,Biryani,42,608.85,37,4.1,12.3,Card,9,Delivered,554.05
+FD10015,2025-01-15,Vadodara,Chinese,35,845.2,58,4.2,14.1,UPI,10,Delivered,760.68
+FD10016,2025-01-16,Pune,Thali,42,784.66,40,3.1,9.9,Wallet,16,Delivered,659.11
+FD10017,2025-01-17,Bengaluru,Burger,29,364.1,18,2.5,14.3,Cash,4,Delivered,349.54
+FD10018,2025-01-18,Vadodara,Biryani,32,654.17,40,4.3,2.7,Cash,12,Delivered,575.67
+FD10019,2025-01-19,Vadodara,Sandwich,43,1450.07,54,3.8,7.4,Wallet,9,Delivered,1319.56
+FD10020,2025-01-20,Delhi,Chinese,58,463.04,23,4.6,9.2,Wallet,8,Delivered,426.0
+FD10021,2025-01-21,Jaipur,Dessert,43,304.65,69,4.6,8.9,UPI,16,Delivered,255.91
+FD10022,2025-01-22,Pune,Pizza,49,697.64,19,4.6,6.3,UPI,0,Cancelled,697.64
+FD10023,2025-01-23,Mumbai,Burger,27,1210.67,70,3.7,5.4,Cash,3,Cancelled,1174.35
+FD10024,2025-01-24,Vadodara,Burger,33,923.36,46,3.3,2.3,UPI,3,Delivered,895.66
+FD10025,2025-01-25,Bengaluru,Sandwich,24,1059.75,34,4.5,6.2,Card,17,Delivered,879.59
+FD10026,2025-01-26,Jaipur,Thali,34,381.78,64,3.6,2.9,UPI,8,Cancelled,351.24
+FD10027,2025-01-27,Jaipur,Burger,40,974.15,25,3.0,11.1,UPI,29,Delivered,691.65
+FD10028,2025-01-28,Mumbai,Biryani,43,566.43,29,4.6,3.5,Cash,24,Delivered,430.49
+FD10029,2025-01-29,Vadodara,Chinese,38,1271.34,46,4.7,1.3,Card,28,Cancelled,915.36
+FD10030,2025-01-30,Bengaluru,Chinese,39,988.43,42,3.7,8.5,UPI,28,Delivered,711.67
+FD10031,2025-01-31,Pune,Dessert,24,394.42,36,2.7,9.1,Card,17,Delivered,327.37
+FD10032,2025-02-01,Ahmedabad,Sandwich,31,209.17,55,3.5,13.1,Card,13,Delivered,181.98
+FD10033,2025-02-02,Bengaluru,Pizza,32,178.83,31,4.5,8.9,Card,24,Cancelled,135.91
+FD10034,2025-02-03,Mumbai,Thali,24,632.54,73,4.8,5.5,Wallet,14,Delivered,543.98
+FD10035,2025-02-04,Jaipur,Pizza,26,486.87,40,3.0,12.1,Wallet,5,Delivered,462.53
+FD10036,2025-02-05,Pune,Burger,25,1011.6,58,2.7,8.3,Wallet,23,Delivered,778.93
+FD10037,2025-02-06,Bengaluru,Sandwich,40,809.08,21,4.7,1.6,Wallet,9,Delivered,736.26
+FD10038,2025-02-07,Ahmedabad,Dessert,46,487.11,56,3.5,8.7,Cash,28,Delivered,350.72
+FD10039,2025-02-08,Ahmedabad,Pizza,35,325.95,71,3.9,13.7,UPI,14,Delivered,280.32
+FD10040,2025-02-09,Delhi,Biryani,48,295.54,40,4.9,6.2,Wallet,28,Delivered,212.79
+FD10041,2025-02-10,Delhi,Chinese,47,1313.23,39,2.7,4.8,Cash,3,Cancelled,1273.83
+FD10042,2025-02-11,Surat,Burger,56,456.0,24,4.1,2.6,UPI,17,Delivered,378.48
+FD10043,2025-02-12,Mumbai,Dessert,52,1019.36,73,2.7,2.7,Wallet,17,Delivered,846.07
+FD10044,2025-02-13,Vadodara,Pizza,35,1238.75,59,3.4,6.8,UPI,24,Delivered,941.45
+FD10045,2025-02-14,Bengaluru,Thali,59,967.43,33,4.5,9.1,Wallet,16,Delivered,812.64
+FD10046,2025-02-15,Bengaluru,Biryani,56,1306.2,25,3.6,1.7,Cash,11,Delivered,1162.52
+FD10047,2025-02-16,Vadodara,Biryani,34,661.5,27,5.0,14.1,Card,6,Delivered,621.81
+FD10048,2025-02-17,Surat,Pizza,31,1439.59,67,3.9,11.4,Card,15,Delivered,1223.65
+FD10049,2025-02-18,Jaipur,Chinese,48,303.74,22,3.3,9.0,UPI,10,Delivered,273.37
+FD10050,2025-02-19,Jaipur,Pizza,41,260.97,54,3.1,12.5,Cash,13,Delivered,227.04
+FD10051,2025-02-20,Surat,Burger,52,1029.0,18,3.4,1.7,Card,2,Delivered,1008.42
+FD10052,2025-02-21,Jaipur,Pizza,51,1421.11,61,3.4,7.4,Wallet,18,Delivered,1165.31
+FD10053,2025-02-22,Delhi,Biryani,20,1236.26,45,2.7,9.6,Card,17,Delivered,1026.1
+FD10054,2025-02-23,Bengaluru,Dessert,54,225.46,42,3.4,12.5,UPI,29,Cancelled,160.08
+FD10055,2025-02-24,Surat,Pizza,60,505.53,25,3.7,11.9,UPI,9,Delivered,460.03
+FD10056,2025-02-25,Bengaluru,Chinese,57,1403.84,57,4.3,4.5,Cash,5,Delivered,1333.65
+FD10057,2025-02-26,Vadodara,Sandwich,43,469.22,15,4.1,14.1,UPI,12,Cancelled,412.91
+FD10058,2025-02-27,Ahmedabad,Dessert,40,1198.02,63,4.3,2.3,Card,9,Delivered,1090.2
+FD10059,2025-02-28,Delhi,Thali,56,1258.68,61,2.5,13.2,Card,17,Delivered,1044.7
+FD10060,2025-03-01,Pune,South Indian,32,803.72,66,3.0,14.6,Card,25,Delivered,602.79
+FD10061,2025-03-02,Delhi,Pizza,21,653.16,52,4.2,3.1,Card,30,Delivered,457.21
+FD10062,2025-03-03,Surat,Chinese,46,741.17,38,3.7,11.0,Cash,19,Delivered,600.35
+FD10063,2025-03-04,Pune,Dessert,39,433.21,68,2.5,1.1,Wallet,25,Delivered,324.91
+FD10064,2025-03-05,Ahmedabad,Chinese,42,1347.36,74,4.5,6.4,Wallet,15,Cancelled,1145.26
+FD10065,2025-03-06,Surat,Thali,30,741.86,71,4.4,8.0,Cash,24,Delivered,563.81
+FD10066,2025-03-07,Mumbai,Biryani,35,1337.79,61,3.9,8.9,UPI,24,Delivered,1016.72
+FD10067,2025-03-08,Bengaluru,Chinese,50,265.86,45,2.7,14.1,Wallet,5,Delivered,252.57
+FD10068,2025-03-09,Ahmedabad,Dessert,33,1483.82,55,4.4,10.2,UPI,12,Delivered,1305.76
+FD10069,2025-03-10,Bengaluru,Chinese,59,731.72,60,4.0,7.5,Wallet,3,Delivered,709.77
+FD10070,2025-03-11,Jaipur,Chinese,19,186.01,64,4.5,12.2,UPI,22,Delivered,145.09
+FD10071,2025-03-12,Mumbai,Chinese,52,172.47,40,4.4,14.3,Cash,13,Cancelled,150.05
+FD10072,2025-03-13,Mumbai,Burger,59,1149.77,63,4.5,0.8,Card,0,Delivered,1149.77
+FD10073,2025-03-14,Ahmedabad,Burger,51,1029.47,64,3.8,14.7,UPI,27,Delivered,751.51
+FD10074,2025-03-15,Mumbai,Biryani,47,1226.94,19,2.9,1.7,Card,19,Delivered,993.82
+FD10075,2025-03-16,Pune,Pizza,30,265.41,34,4.2,12.3,UPI,4,Delivered,254.79
+FD10076,2025-03-17,Mumbai,Chinese,30,169.09,66,4.1,4.6,UPI,7,Delivered,157.25
+FD10077,2025-03-18,Bengaluru,Thali,35,821.84,55,4.4,2.4,UPI,11,Delivered,731.44
+FD10078,2025-03-19,Bengaluru,Pizza,49,654.88,25,2.9,6.9,UPI,1,Delivered,648.33
+FD10079,2025-03-20,Surat,Thali,49,757.49,70,3.0,9.8,UPI,11,Cancelled,674.17
+FD10080,2025-03-21,Bengaluru,Pizza,52,1488.39,68,4.7,6.0,Card,4,Delivered,1428.85
+FD10081,2025-03-22,Surat,Biryani,56,1459.63,47,4.4,1.3,UPI,21,Delivered,1153.11
+FD10082,2025-03-23,Bengaluru,Chinese,46,1420.4,64,4.8,9.2,Card,4,Delivered,1363.58
+FD10083,2025-03-24,Pune,Chinese,46,1201.7,52,4.4,13.6,Cash,30,Delivered,841.19
+FD10084,2025-03-25,Vadodara,South Indian,33,609.68,41,4.0,6.1,Wallet,12,Delivered,536.52
+FD10085,2025-03-26,Surat,Thali,27,688.74,48,4.1,3.6,UPI,8,Delivered,633.64
+FD10086,2025-03-27,Delhi,Pizza,47,878.47,29,4.7,6.9,Wallet,9,Delivered,799.41
+FD10087,2025-03-28,Jaipur,Pizza,42,1266.14,46,3.9,1.2,Card,0,Delivered,1266.14
+FD10088,2025-03-29,Ahmedabad,Sandwich,56,214.82,72,4.1,12.4,Cash,29,Delivered,152.52
+FD10089,2025-03-30,Bengaluru,Sandwich,37,705.53,35,2.9,12.5,Cash,2,Delivered,691.42
+FD10090,2025-03-31,Mumbai,Burger,22,234.01,60,3.7,9.0,Cash,29,Delivered,166.15
+FD10091,2025-04-01,Vadodara,South Indian,18,830.23,19,4.3,5.6,Wallet,17,Delivered,689.09
+FD10092,2025-04-02,Bengaluru,Dessert,47,1360.48,20,3.2,12.1,Card,11,Delivered,1210.83
+FD10093,2025-04-03,Mumbai,Sandwich,20,1199.83,52,3.0,8.5,UPI,28,Cancelled,863.88
+FD10094,2025-04-04,Jaipur,Dessert,31,434.42,36,3.3,12.5,UPI,2,Delivered,425.73
+FD10095,2025-04-05,Jaipur,Burger,47,1466.87,32,3.1,9.7,Card,25,Delivered,1100.15
+FD10096,2025-04-06,Jaipur,Burger,21,1040.94,28,3.0,11.9,Wallet,24,Delivered,791.11
+FD10097,2025-04-07,Mumbai,Burger,35,134.39,24,3.6,9.2,UPI,28,Delivered,96.76
+FD10098,2025-04-08,Bengaluru,Thali,54,472.47,60,4.8,6.5,Card,29,Cancelled,335.45
+FD10099,2025-04-09,Jaipur,Thali,42,479.78,27,3.8,14.4,UPI,8,Cancelled,441.4
+FD10100,2025-04-10,Pune,Biryani,18,215.57,45,3.0,8.3,Cash,25,Delivered,161.68
+FD10101,2025-04-11,Surat,Biryani,32,1444.56,44,2.7,9.3,UPI,1,Delivered,1430.11
+FD10102,2025-04-12,Mumbai,Burger,26,779.99,17,4.2,3.7,Wallet,29,Cancelled,553.79
+FD10103,2025-04-13,Mumbai,South Indian,32,1356.22,44,3.5,9.6,Card,2,Delivered,1329.1
+FD10104,2025-04-14,Bengaluru,Pizza,41,564.66,20,4.6,8.8,Wallet,13,Delivered,491.25
+FD10105,2025-04-15,Mumbai,Thali,21,292.82,43,4.1,3.2,Card,3,Delivered,284.04
+FD10106,2025-04-16,Mumbai,South Indian,29,774.58,22,4.5,1.4,Cash,24,Delivered,588.68
+FD10107,2025-04-17,Jaipur,Chinese,54,277.26,58,3.2,9.3,Card,18,Delivered,227.35
+FD10108,2025-04-18,Bengaluru,Thali,54,790.7,59,4.2,11.6,UPI,12,Delivered,695.82
+FD10109,2025-04-19,Jaipur,Thali,60,1390.01,57,3.2,8.1,UPI,6,Cancelled,1306.61
+FD10110,2025-04-20,Surat,Biryani,23,838.66,58,4.8,3.8,Cash,11,Delivered,746.41
+FD10111,2025-04-21,Vadodara,Pizza,56,970.77,47,4.1,10.2,Card,2,Delivered,951.35
+FD10112,2025-04-22,Surat,Pizza,41,336.16,31,3.3,1.7,Cash,22,Cancelled,262.2
+FD10113,2025-04-23,Vadodara,Sandwich,28,180.36,62,3.2,6.9,UPI,22,Delivered,140.68
+FD10114,2025-04-24,Jaipur,Dessert,30,272.91,25,3.0,2.9,Wallet,8,Delivered,251.08
+FD10115,2025-04-25,Surat,Dessert,51,945.97,27,4.2,3.2,Cash,1,Delivered,936.51
+FD10116,2025-04-26,Bengaluru,Dessert,42,251.12,64,3.0,3.4,Wallet,28,Delivered,180.81
+FD10117,2025-04-27,Ahmedabad,Dessert,24,638.87,25,4.0,6.1,Wallet,21,Delivered,504.71
+FD10118,2025-04-28,Jaipur,Chinese,21,879.13,45,3.2,1.2,Card,8,Cancelled,808.8
+FD10119,2025-04-29,Vadodara,Chinese,25,656.34,42,4.2,6.3,Cash,11,Delivered,584.14
+FD10120,2025-04-30,Pune,Thali,37,345.88,58,4.5,7.9,Wallet,30,Delivered,242.12
+FD10121,2025-05-01,Vadodara,Burger,46,497.83,20,4.4,7.5,Wallet,11,Delivered,443.07
+FD10122,2025-05-02,Pune,Biryani,27,1401.08,55,4.4,6.1,Card,14,Delivered,1204.93
+FD10123,2025-05-03,Mumbai,Biryani,60,1052.86,30,3.0,12.7,Card,1,Delivered,1042.33
+FD10124,2025-05-04,Surat,Dessert,51,804.55,18,2.7,2.6,UPI,17,Delivered,667.78
+FD10125,2025-05-05,Pune,Thali,43,137.55,49,4.2,7.8,Wallet,12,Delivered,121.04
+FD10126,2025-05-06,Vadodara,Sandwich,58,1489.53,74,3.4,1.4,UPI,13,Delivered,1295.89
+FD10127,2025-05-07,Mumbai,South Indian,20,1046.61,62,3.6,1.5,Wallet,4,Delivered,1004.75
+FD10128,2025-05-08,Ahmedabad,Burger,23,557.35,70,2.6,8.8,UPI,25,Cancelled,418.01
+FD10129,2025-05-09,Bengaluru,Thali,22,1333.39,73,3.1,8.7,Card,9,Delivered,1213.38
+FD10130,2025-05-10,Bengaluru,Burger,22,476.64,40,2.6,13.2,Cash,11,Delivered,424.21
+FD10131,2025-05-11,Bengaluru,Burger,40,870.74,71,4.7,8.6,Card,9,Delivered,792.37
+FD10132,2025-05-12,Pune,Burger,26,997.78,26,3.1,14.4,UPI,23,Delivered,768.29
+FD10133,2025-05-13,Ahmedabad,Thali,52,425.07,25,3.9,1.2,UPI,10,Delivered,382.56
+FD10134,2025-05-14,Pune,Dessert,37,1470.19,51,2.6,1.9,Cash,30,Delivered,1029.13
+FD10135,2025-05-15,Surat,Biryani,59,1152.5,39,4.2,1.1,Wallet,24,Delivered,875.9
+FD10136,2025-05-16,Pune,Biryani,52,889.78,32,3.3,3.2,UPI,1,Delivered,880.88
+FD10137,2025-05-17,Ahmedabad,Dessert,35,369.22,33,4.7,8.3,UPI,4,Delivered,354.45
+FD10138,2025-05-18,Ahmedabad,Burger,34,194.32,37,4.7,9.9,UPI,29,Delivered,137.97
+FD10139,2025-05-19,Surat,South Indian,41,561.68,69,3.3,1.2,Cash,6,Delivered,527.98
+FD10140,2025-05-20,Ahmedabad,Pizza,20,1159.4,52,4.8,14.2,Card,30,Cancelled,811.58
+FD10141,2025-05-21,Vadodara,Thali,49,491.68,68,5.0,12.7,UPI,5,Delivered,467.1
+FD10142,2025-05-22,Ahmedabad,Pizza,52,864.59,32,4.6,4.8,Cash,21,Delivered,683.03
+FD10143,2025-05-23,Bengaluru,Sandwich,55,1124.57,40,4.6,1.6,UPI,22,Delivered,877.16
+FD10144,2025-05-24,Vadodara,Dessert,30,268.96,20,3.1,3.0,Wallet,2,Delivered,263.58
+FD10145,2025-05-25,Vadodara,South Indian,42,1065.71,18,3.9,2.3,Cash,12,Delivered,937.82
+FD10146,2025-05-26,Surat,Thali,26,246.78,58,2.7,2.3,UPI,2,Cancelled,241.84
+FD10147,2025-05-27,Delhi,Dessert,21,1451.88,65,2.7,8.0,Cash,25,Delivered,1088.91
+FD10148,2025-05-28,Delhi,Burger,31,793.98,43,5.0,4.1,UPI,24,Delivered,603.42
+FD10149,2025-05-29,Ahmedabad,Biryani,54,327.93,73,3.3,5.7,Card,29,Delivered,232.83
+FD10150,2025-05-30,Vadodara,Pizza,51,592.49,48,4.4,14.8,UPI,23,Cancelled,456.22
+FD10151,2025-05-31,Delhi,Chinese,28,690.51,31,4.5,10.4,Cash,20,Delivered,552.41
+FD10152,2025-06-01,Delhi,Chinese,58,1166.3,57,4.6,14.3,Wallet,5,Delivered,1107.98
+FD10153,2025-06-02,Ahmedabad,South Indian,20,1145.92,57,5.0,2.6,Wallet,10,Delivered,1031.33
+FD10154,2025-06-03,Delhi,Burger,45,964.48,67,3.1,6.0,Wallet,27,Delivered,704.07
+FD10155,2025-06-04,Pune,Sandwich,46,266.18,30,2.6,8.5,UPI,25,Cancelled,199.64
+FD10156,2025-06-05,Mumbai,Pizza,26,329.17,16,3.5,1.6,Card,16,Delivered,276.5
+FD10157,2025-06-06,Surat,Burger,20,249.38,48,2.8,0.6,UPI,9,Delivered,226.94
+FD10158,2025-06-07,Mumbai,Pizza,42,916.5,69,2.6,10.2,Wallet,11,Delivered,815.68
+FD10159,2025-06-08,Ahmedabad,South Indian,51,1330.45,22,3.4,9.8,Cash,16,Delivered,1117.58
+FD10160,2025-06-09,Bengaluru,South Indian,29,718.64,27,4.5,6.5,Wallet,3,Delivered,697.08
+FD10161,2025-06-10,Surat,Sandwich,59,341.97,56,3.9,7.6,Cash,1,Delivered,338.55
+FD10162,2025-06-11,Ahmedabad,Chinese,26,890.1,22,3.3,6.5,Card,10,Delivered,801.09
+FD10163,2025-06-12,Vadodara,Burger,32,1240.22,44,4.1,0.8,Cash,6,Cancelled,1165.81
+FD10164,2025-06-13,Bengaluru,Thali,57,1143.56,46,3.1,5.4,UPI,1,Delivered,1132.12
+FD10165,2025-06-14,Mumbai,Chinese,42,1336.4,50,2.5,3.1,UPI,25,Delivered,1002.3
+FD10166,2025-06-15,Ahmedabad,Burger,22,503.5,61,4.4,1.9,UPI,17,Delivered,417.9
+FD10167,2025-06-16,Vadodara,Chinese,28,387.66,44,4.1,14.4,Cash,20,Delivered,310.13
+FD10168,2025-06-17,Surat,Thali,51,1334.15,15,4.4,9.2,UPI,3,Delivered,1294.13
+FD10169,2025-06-18,Surat,Biryani,41,1027.43,57,2.6,11.1,UPI,7,Cancelled,955.51
+FD10170,2025-06-19,Jaipur,Biryani,32,549.08,53,4.6,5.1,UPI,19,Delivered,444.75
+FD10171,2025-06-20,Vadodara,Sandwich,55,1144.44,31,4.0,6.2,Card,13,Delivered,995.66
+FD10172,2025-06-21,Pune,Biryani,25,1244.86,73,3.9,3.9,Cash,11,Cancelled,1107.93
+FD10173,2025-06-22,Delhi,Biryani,22,968.67,34,4.1,1.9,Cash,21,Cancelled,765.25
+FD10174,2025-06-23,Bengaluru,Dessert,43,1069.28,38,4.7,3.1,Wallet,20,Delivered,855.42
+FD10175,2025-06-24,Vadodara,Pizza,35,637.86,64,4.0,12.1,Cash,26,Delivered,472.02
+FD10176,2025-06-25,Jaipur,Dessert,23,863.4,36,4.0,10.3,Card,29,Delivered,613.01
+FD10177,2025-06-26,Delhi,Dessert,54,843.34,43,5.0,8.4,Cash,17,Delivered,699.97
+FD10178,2025-06-27,Delhi,Sandwich,30,1290.31,36,4.4,7.4,Card,10,Cancelled,1161.28
+FD10179,2025-06-28,Ahmedabad,Dessert,45,1279.15,58,3.6,13.9,Card,30,Delivered,895.4
+FD10180,2025-06-29,Delhi,Biryani,22,1269.1,23,4.3,1.6,Cash,28,Delivered,913.75
+FD10181,2025-06-30,Pune,Thali,30,135.22,51,3.5,4.6,Wallet,27,Cancelled,98.71
+FD10182,2025-07-01,Surat,Sandwich,34,1154.37,24,3.1,5.6,UPI,29,Delivered,819.6
+FD10183,2025-07-02,Jaipur,Sandwich,57,1166.97,50,4.0,11.8,UPI,7,Cancelled,1085.28
+FD10184,2025-07-03,Delhi,South Indian,49,1056.16,51,4.8,14.9,Cash,1,Delivered,1045.6
+FD10185,2025-07-04,Ahmedabad,Sandwich,46,1163.65,42,4.8,4.0,Cash,24,Delivered,884.37
+FD10186,2025-07-05,Pune,South Indian,20,1281.92,42,3.4,13.2,Card,14,Cancelled,1102.45
+FD10187,2025-07-06,Mumbai,Sandwich,57,769.04,56,3.8,12.5,Cash,8,Delivered,707.52
+FD10188,2025-07-07,Surat,Pizza,51,812.83,57,3.0,3.8,Card,18,Delivered,666.52
+FD10189,2025-07-08,Surat,Biryani,57,292.11,35,5.0,6.3,Wallet,19,Delivered,236.61
+FD10190,2025-07-09,Jaipur,Sandwich,44,651.82,38,5.0,6.4,Cash,7,Delivered,606.19
+FD10191,2025-07-10,Surat,Biryani,30,1007.84,56,4.1,14.7,UPI,24,Delivered,765.96
+FD10192,2025-07-11,Delhi,Biryani,50,1196.95,74,4.5,3.1,UPI,18,Delivered,981.5
+FD10193,2025-07-12,Ahmedabad,Chinese,23,419.75,54,4.3,12.1,Cash,4,Delivered,402.96
+FD10194,2025-07-13,Surat,Sandwich,41,310.2,16,4.0,5.3,Card,10,Delivered,279.18
+FD10195,2025-07-14,Surat,Burger,36,1035.0,69,2.6,11.1,UPI,14,Cancelled,890.1
+FD10196,2025-07-15,Mumbai,Chinese,33,122.59,22,3.6,6.6,Card,7,Delivered,114.01
+FD10197,2025-07-16,Mumbai,Burger,57,366.15,62,4.2,8.9,Cash,18,Delivered,300.24
+FD10198,2025-07-17,Bengaluru,Biryani,45,160.12,41,4.2,12.6,Cash,22,Delivered,124.89
+FD10199,2025-07-18,Pune,Biryani,50,350.3,36,3.4,12.2,UPI,26,Delivered,259.22
+FD10200,2025-07-19,Delhi,Chinese,58,370.22,51,4.9,13.1,Cash,7,Delivered,344.3
+FD10201,2025-07-20,Surat,Chinese,30,654.99,41,2.9,1.4,Wallet,25,Delivered,491.24
+FD10202,2025-07-21,Vadodara,Burger,60,675.21,71,3.8,10.5,Wallet,26,Cancelled,499.66
+FD10203,2025-07-22,Surat,South Indian,42,1326.48,43,4.2,2.5,UPI,29,Cancelled,941.8
+FD10204,2025-07-23,Ahmedabad,Burger,59,823.95,17,4.2,6.5,Wallet,18,Delivered,675.64
+FD10205,2025-07-24,Bengaluru,Chinese,53,1118.3,58,4.1,8.5,Card,17,Delivered,928.19
+FD10206,2025-07-25,Pune,Thali,44,263.71,27,3.2,6.3,UPI,9,Delivered,239.98
+FD10207,2025-07-26,Vadodara,Chinese,55,431.11,59,2.9,8.0,UPI,28,Delivered,310.4
+FD10208,2025-07-27,Bengaluru,Thali,24,1090.06,24,4.1,14.9,Card,6,Cancelled,1024.66
+FD10209,2025-07-28,Jaipur,Pizza,22,192.87,50,4.0,2.5,Wallet,27,Cancelled,140.8
+FD10210,2025-07-29,Pune,Chinese,60,791.5,23,2.9,10.3,Wallet,8,Cancelled,728.18
+FD10211,2025-07-30,Surat,Pizza,48,947.13,68,4.3,6.2,Wallet,0,Delivered,947.13
+FD10212,2025-07-31,Surat,South Indian,40,950.96,70,3.6,2.4,UPI,18,Delivered,779.79
+FD10213,2025-08-01,Pune,Burger,59,151.65,69,4.2,2.8,UPI,4,Delivered,145.58
+FD10214,2025-08-02,Surat,Thali,27,564.51,41,4.6,14.3,Wallet,18,Delivered,462.9
+FD10215,2025-08-03,Delhi,Burger,49,998.36,48,2.9,13.3,Cash,0,Delivered,998.36
+FD10216,2025-08-04,Pune,Pizza,60,325.62,65,2.5,13.7,Wallet,14,Delivered,280.03
+FD10217,2025-08-05,Bengaluru,Thali,47,1079.67,15,4.4,14.9,Card,15,Cancelled,917.72
+FD10218,2025-08-06,Pune,Burger,56,1149.38,46,4.0,3.5,UPI,22,Delivered,896.52
+FD10219,2025-08-07,Vadodara,Chinese,48,1475.12,39,4.2,5.7,Card,6,Delivered,1386.61
+FD10220,2025-08-08,Surat,Biryani,35,409.58,43,4.6,10.2,Card,25,Delivered,307.18
+FD10221,2025-08-09,Delhi,Pizza,53,1258.68,21,4.5,7.5,UPI,11,Delivered,1120.23
+FD10222,2025-08-10,Delhi,Burger,19,838.01,63,4.9,6.6,Cash,7,Delivered,779.35
+FD10223,2025-08-11,Jaipur,Pizza,31,635.38,17,3.8,5.7,Wallet,4,Cancelled,609.96
+FD10224,2025-08-12,Bengaluru,Dessert,30,288.88,34,3.7,9.1,Card,9,Delivered,262.88
+FD10225,2025-08-13,Mumbai,Pizza,46,1135.0,34,3.5,8.8,UPI,27,Delivered,828.55
+FD10226,2025-08-14,Mumbai,Thali,29,445.48,67,2.9,2.8,Card,20,Cancelled,356.38
+FD10227,2025-08-15,Pune,Dessert,56,632.56,44,3.9,7.3,Wallet,4,Delivered,607.26
+FD10228,2025-08-16,Jaipur,Sandwich,19,206.31,49,3.2,8.5,Cash,16,Delivered,173.3
+FD10229,2025-08-17,Ahmedabad,Thali,49,1225.89,49,4.8,8.8,Cash,25,Delivered,919.42
+FD10230,2025-08-18,Pune,Biryani,30,1177.89,63,4.0,3.5,Cash,4,Delivered,1130.77
+FD10231,2025-08-19,Jaipur,Dessert,44,1132.39,53,4.0,11.3,UPI,21,Delivered,894.59
+FD10232,2025-08-20,Bengaluru,Sandwich,58,533.23,41,3.4,0.9,UPI,14,Delivered,458.58
+FD10233,2025-08-21,Bengaluru,Chinese,34,359.4,40,2.6,5.6,Cash,12,Delivered,316.27
+FD10234,2025-08-22,Bengaluru,Pizza,57,999.82,28,2.6,11.8,Wallet,27,Cancelled,729.87
+FD10235,2025-08-23,Bengaluru,Burger,48,804.71,31,3.6,8.7,Wallet,0,Delivered,804.71
+FD10236,2025-08-24,Bengaluru,South Indian,51,365.99,32,2.7,4.3,UPI,10,Delivered,329.39
+FD10237,2025-08-25,Jaipur,Pizza,41,1066.56,59,4.0,10.6,Cash,22,Delivered,831.92
+FD10238,2025-08-26,Jaipur,Sandwich,52,1487.75,66,4.7,8.7,Wallet,0,Cancelled,1487.75
+FD10239,2025-08-27,Delhi,Pizza,23,1151.16,43,4.7,12.0,Wallet,10,Delivered,1036.04
+FD10240,2025-08-28,Vadodara,Biryani,36,1141.18,34,4.1,11.2,Wallet,17,Delivered,947.18
+FD10241,2025-08-29,Mumbai,Chinese,47,1431.43,67,3.0,9.3,UPI,17,Delivered,1188.09
+FD10242,2025-08-30,Surat,South Indian,24,400.05,41,4.7,7.6,Cash,20,Delivered,320.04
+FD10243,2025-08-31,Bengaluru,Dessert,27,900.46,32,4.7,2.4,Card,29,Delivered,639.33
+FD10244,2025-09-01,Ahmedabad,Dessert,58,1471.91,18,3.0,4.3,Cash,25,Delivered,1103.93
+FD10245,2025-09-02,Surat,Dessert,49,348.11,15,4.3,6.6,Cash,15,Delivered,295.89
+FD10246,2025-09-03,Jaipur,Sandwich,51,1086.35,64,3.2,9.2,UPI,12,Cancelled,955.99
+FD10247,2025-09-04,Ahmedabad,Thali,45,928.42,15,4.5,7.9,Wallet,6,Delivered,872.71
+FD10248,2025-09-05,Ahmedabad,Thali,32,929.34,72,5.0,4.7,Wallet,0,Delivered,929.34
+FD10249,2025-09-06,Ahmedabad,Burger,47,1082.79,40,2.6,0.6,UPI,25,Delivered,812.09
+FD10250,2025-09-07,Delhi,South Indian,54,1402.87,59,4.7,7.7,UPI,15,Cancelled,1192.44
+FD10251,2025-09-08,Jaipur,Dessert,46,1199.96,34,4.1,4.6,UPI,0,Delivered,1199.96
+FD10252,2025-09-09,Ahmedabad,Thali,39,197.47,66,4.9,11.2,UPI,16,Delivered,165.87
+FD10253,2025-09-10,Bengaluru,Sandwich,21,1296.76,37,3.7,0.8,UPI,5,Delivered,1231.92
+FD10254,2025-09-11,Pune,Burger,37,431.25,24,4.6,9.0,Card,1,Delivered,426.94
+FD10255,2025-09-12,Ahmedabad,Chinese,49,640.14,73,2.7,14.2,Cash,16,Delivered,537.72
+FD10256,2025-09-13,Delhi,Burger,53,757.19,25,3.3,3.0,Cash,5,Delivered,719.33
+FD10257,2025-09-14,Surat,Thali,21,783.65,55,2.7,7.3,Cash,13,Cancelled,681.78
+FD10258,2025-09-15,Jaipur,Biryani,44,720.55,55,4.9,1.8,Wallet,17,Delivered,598.06
+FD10259,2025-09-16,Vadodara,Sandwich,34,1413.55,19,4.5,9.6,Card,5,Delivered,1342.87
+FD10260,2025-09-17,Delhi,Biryani,29,1094.31,72,4.6,8.5,Cash,9,Delivered,995.82
+FD10261,2025-09-18,Ahmedabad,Dessert,39,991.02,15,4.8,6.4,Wallet,23,Delivered,763.09
+FD10262,2025-09-19,Jaipur,Biryani,34,188.78,31,2.7,8.1,Card,17,Delivered,156.69
+FD10263,2025-09-20,Pune,Dessert,27,1367.4,36,3.5,13.5,Card,26,Delivered,1011.88
+FD10264,2025-09-21,Ahmedabad,Dessert,18,1374.96,48,2.7,3.3,Wallet,8,Delivered,1264.96
+FD10265,2025-09-22,Delhi,Thali,39,1196.69,70,3.0,0.8,Card,7,Cancelled,1112.92
+FD10266,2025-09-23,Mumbai,Biryani,43,129.7,59,3.1,13.0,Wallet,27,Delivered,94.68
+FD10267,2025-09-24,Bengaluru,Dessert,35,199.05,55,3.7,8.9,Cash,9,Delivered,181.14
+FD10268,2025-09-25,Vadodara,South Indian,31,430.81,43,3.2,13.4,Wallet,16,Delivered,361.88
+FD10269,2025-09-26,Surat,Chinese,46,301.26,18,2.8,9.2,Card,22,Cancelled,234.98
+FD10270,2025-09-27,Delhi,Burger,29,670.39,19,2.9,12.2,Cash,29,Delivered,475.98
+FD10271,2025-09-28,Jaipur,Burger,53,1393.22,25,2.9,6.7,Cash,28,Delivered,1003.12
+FD10272,2025-09-29,Vadodara,Thali,52,771.44,70,4.9,11.4,UPI,25,Delivered,578.58
+FD10273,2025-09-30,Vadodara,Biryani,29,138.5,65,4.4,13.7,UPI,5,Delivered,131.57
+FD10274,2025-10-01,Vadodara,Biryani,24,510.19,35,4.9,8.8,Card,13,Delivered,443.87
+FD10275,2025-10-02,Ahmedabad,Dessert,46,181.54,49,3.6,3.1,Wallet,21,Delivered,143.42
+FD10276,2025-10-03,Bengaluru,Sandwich,28,170.08,26,3.2,4.4,Wallet,21,Delivered,134.36
+FD10277,2025-10-04,Ahmedabad,Pizza,50,500.49,40,4.5,3.4,Card,5,Delivered,475.47
+FD10278,2025-10-05,Jaipur,Dessert,23,500.35,65,3.3,4.1,Cash,25,Delivered,375.26
+FD10279,2025-10-06,Ahmedabad,Chinese,32,1206.23,33,3.2,4.9,Card,6,Delivered,1133.86
+FD10280,2025-10-07,Mumbai,South Indian,49,1465.27,59,3.1,8.5,Card,11,Cancelled,1304.09
+FD10281,2025-10-08,Bengaluru,Burger,28,632.27,74,2.8,9.0,Cash,2,Delivered,619.62
+FD10282,2025-10-09,Bengaluru,Dessert,40,711.86,21,3.1,6.7,Wallet,13,Delivered,619.32
+FD10283,2025-10-10,Jaipur,Pizza,43,1285.81,61,3.4,9.4,Card,21,Delivered,1015.79
+FD10284,2025-10-11,Surat,Pizza,51,490.03,69,4.2,1.7,Wallet,18,Cancelled,401.82
+FD10285,2025-10-12,Mumbai,Dessert,51,335.81,21,2.7,1.8,Card,22,Delivered,261.93
+FD10286,2025-10-13,Delhi,Thali,46,1297.26,40,3.0,3.0,Cash,15,Delivered,1102.67
+FD10287,2025-10-14,Ahmedabad,Burger,21,184.17,54,4.5,8.0,Cash,6,Delivered,173.12
+FD10288,2025-10-15,Pune,Thali,34,975.19,19,2.9,3.6,UPI,7,Cancelled,906.93
+FD10289,2025-10-16,Ahmedabad,South Indian,52,895.55,35,3.4,4.6,Cash,17,Delivered,743.31
+FD10290,2025-10-17,Vadodara,Pizza,30,597.37,28,4.7,6.3,UPI,24,Delivered,454.0
+FD10291,2025-10-18,Ahmedabad,Pizza,58,554.96,18,2.9,12.3,Card,12,Cancelled,488.36
+FD10292,2025-10-19,Delhi,Chinese,56,1185.16,37,2.7,0.7,Wallet,20,Delivered,948.13
+FD10293,2025-10-20,Ahmedabad,South Indian,32,239.27,56,3.7,9.9,Cash,8,Delivered,220.13
+FD10294,2025-10-21,Mumbai,Pizza,46,446.76,34,3.3,10.2,Cash,9,Delivered,406.55
+FD10295,2025-10-22,Mumbai,South Indian,46,1130.78,29,3.9,12.1,Cash,20,Cancelled,904.62
+FD10296,2025-10-23,Bengaluru,Burger,28,876.68,64,4.5,14.0,Card,22,Delivered,683.81
+FD10297,2025-10-24,Jaipur,Biryani,49,296.62,66,2.8,0.8,UPI,26,Delivered,219.5
+FD10298,2025-10-25,Surat,Pizza,19,1337.35,59,4.0,2.7,Card,8,Delivered,1230.36
+FD10299,2025-10-26,Pune,Chinese,31,662.96,43,3.8,13.3,Wallet,14,Delivered,570.15
+FD10300,2025-10-27,Vadodara,Burger,37,1262.46,22,2.9,7.1,Card,19,Delivered,1022.59
+FD10301,2025-10-28,Ahmedabad,Dessert,39,1207.04,55,4.1,8.7,Wallet,1,Delivered,1194.97
+FD10302,2025-10-29,Ahmedabad,South Indian,28,981.71,62,3.2,10.1,Cash,24,Delivered,746.1
+FD10303,2025-10-30,Delhi,Dessert,44,802.38,33,3.7,10.3,Wallet,12,Delivered,706.09
+FD10304,2025-10-31,Jaipur,Thali,20,1471.78,62,2.7,14.0,Wallet,1,Delivered,1457.06
+FD10305,2025-11-01,Mumbai,Burger,34,320.05,53,3.6,15.0,UPI,18,Delivered,262.44
+FD10306,2025-11-02,Pune,Dessert,45,1120.71,60,3.3,10.9,Wallet,25,Cancelled,840.53
+FD10307,2025-11-03,Bengaluru,Sandwich,46,383.84,42,4.6,4.7,Wallet,1,Delivered,380.0
+FD10308,2025-11-04,Mumbai,Sandwich,38,586.8,60,2.6,13.3,Card,2,Delivered,575.06
+FD10309,2025-11-05,Vadodara,Pizza,33,546.0,71,3.5,1.2,Cash,5,Delivered,518.7
+FD10310,2025-11-06,Jaipur,South Indian,54,1426.91,41,3.6,3.9,Card,2,Cancelled,1398.37
+FD10311,2025-11-07,Vadodara,Biryani,37,1454.95,18,4.3,13.5,Card,30,Delivered,1018.46
+FD10312,2025-11-08,Surat,Burger,23,372.56,72,3.9,4.2,Cash,9,Delivered,339.03
+FD10313,2025-11-09,Bengaluru,Pizza,36,150.41,29,4.2,3.7,Cash,23,Delivered,115.82
+FD10314,2025-11-10,Surat,Chinese,22,1113.61,49,4.4,2.5,Wallet,26,Delivered,824.07
+FD10315,2025-11-11,Delhi,Thali,20,696.83,51,4.7,13.0,Wallet,5,Delivered,661.99
+FD10316,2025-11-12,Vadodara,South Indian,18,242.6,15,3.3,7.8,UPI,22,Cancelled,189.23
+FD10317,2025-11-13,Delhi,Burger,55,1063.58,17,3.8,10.3,Card,15,Delivered,904.04
+FD10318,2025-11-14,Ahmedabad,Sandwich,32,872.25,61,4.6,4.0,Cash,16,Delivered,732.69
+FD10319,2025-11-15,Surat,Burger,51,1473.11,38,5.0,11.5,Wallet,18,Cancelled,1207.95
+FD10320,2025-11-16,Jaipur,Biryani,52,433.83,41,4.7,11.5,Cash,2,Delivered,425.15
+FD10321,2025-11-17,Vadodara,Sandwich,42,677.49,54,3.4,5.0,Wallet,17,Delivered,562.32
+FD10322,2025-11-18,Pune,Biryani,41,868.71,50,3.0,6.5,UPI,6,Delivered,816.59
+FD10323,2025-11-19,Bengaluru,Chinese,29,1212.55,48,3.7,3.5,UPI,8,Delivered,1115.55
+FD10324,2025-11-20,Mumbai,Thali,35,877.4,43,4.4,14.7,Cash,19,Delivered,710.69
+FD10325,2025-11-21,Jaipur,Chinese,32,965.8,38,3.7,9.9,UPI,11,Delivered,859.56
+FD10326,2025-11-22,Jaipur,Pizza,33,432.08,38,3.7,14.1,Cash,4,Delivered,414.8
+FD10327,2025-11-23,Delhi,Pizza,44,1288.75,56,4.6,4.9,Wallet,2,Delivered,1262.97
+FD10328,2025-11-24,Surat,Chinese,25,711.51,18,3.4,11.8,Card,10,Delivered,640.36
+FD10329,2025-11-25,Vadodara,Thali,42,314.52,17,4.6,11.6,UPI,24,Delivered,239.04
+FD10330,2025-11-26,Vadodara,Chinese,34,1036.58,48,3.5,10.5,Wallet,29,Cancelled,735.97
+FD10331,2025-11-27,Ahmedabad,Thali,46,418.2,71,3.3,14.5,Card,3,Cancelled,405.65
+FD10332,2025-11-28,Ahmedabad,Thali,25,254.64,63,3.6,6.2,Card,4,Delivered,244.45
+FD10333,2025-11-29,Bengaluru,Dessert,32,1309.54,37,4.4,2.4,Card,0,Delivered,1309.54
+FD10334,2025-11-30,Delhi,Sandwich,44,755.02,67,2.8,10.2,Wallet,26,Delivered,558.71
+FD10335,2025-12-01,Jaipur,South Indian,24,1154.01,70,3.0,11.1,Wallet,27,Delivered,842.43
+FD10336,2025-12-02,Vadodara,Thali,20,521.01,66,4.9,8.8,Cash,30,Delivered,364.71
+FD10337,2025-12-03,Pune,Biryani,46,1206.02,37,2.9,3.5,Card,28,Delivered,868.33
+FD10338,2025-12-04,Delhi,Thali,41,274.47,59,3.9,7.8,Card,17,Delivered,227.81
+FD10339,2025-12-05,Bengaluru,Thali,20,611.24,19,3.9,5.0,Card,11,Delivered,544.0
+FD10340,2025-12-06,Bengaluru,Thali,37,1469.73,45,3.7,6.7,Cash,12,Delivered,1293.36
+FD10341,2025-12-07,Delhi,Dessert,32,1215.71,67,4.1,9.9,Card,8,Delivered,1118.45
+FD10342,2025-12-08,Bengaluru,Sandwich,42,806.21,55,3.1,11.3,Wallet,1,Cancelled,798.15
+FD10343,2025-12-09,Delhi,Dessert,47,588.89,71,3.9,3.9,Card,4,Delivered,565.33
+FD10344,2025-12-10,Mumbai,Pizza,31,1323.55,71,3.4,6.4,UPI,12,Delivered,1164.72
+FD10345,2025-12-11,Delhi,Dessert,24,871.89,74,4.2,4.4,Wallet,15,Delivered,741.11
+FD10346,2025-12-12,Surat,Biryani,34,1166.63,68,2.9,3.4,Cash,15,Delivered,991.64
+FD10347,2025-12-13,Delhi,Biryani,37,1160.67,20,3.9,11.9,Card,23,Delivered,893.72
+FD10348,2025-12-14,Bengaluru,Dessert,53,144.77,51,3.0,13.7,UPI,2,Delivered,141.87
+FD10349,2025-12-15,Vadodara,Sandwich,26,294.23,71,3.2,5.9,Cash,21,Cancelled,232.44
+FD10350,2025-12-16,Surat,Chinese,55,1030.29,24,3.0,11.4,Cash,3,Delivered,999.38
+FD10351,2025-12-17,Bengaluru,South Indian,39,343.04,54,3.0,13.5,Wallet,10,Delivered,308.74
+FD10352,2025-12-18,Ahmedabad,Sandwich,19,472.58,21,4.6,12.8,Cash,22,Delivered,368.61
+FD10353,2025-12-19,Ahmedabad,Dessert,41,1426.36,53,3.2,3.2,Cash,25,Delivered,1069.77
+FD10354,2025-12-20,Vadodara,Thali,25,893.05,52,4.8,14.4,Cash,13,Cancelled,776.95
+FD10355,2025-12-21,Vadodara,Burger,28,1156.01,35,4.9,6.0,Cash,28,Delivered,832.33
+FD10356,2025-12-22,Surat,South Indian,30,890.01,34,3.9,5.4,Card,2,Delivered,872.21
+FD10357,2025-12-23,Mumbai,South Indian,34,882.47,17,2.9,1.4,Card,15,Delivered,750.1
+FD10358,2025-12-24,Vadodara,Biryani,25,249.93,65,3.4,7.5,Card,21,Delivered,197.44
+FD10359,2025-12-25,Ahmedabad,South Indian,38,594.26,36,4.5,2.1,Card,14,Delivered,511.06
+FD10360,2025-12-26,Delhi,Dessert,35,509.75,61,3.4,4.1,UPI,27,Delivered,372.12
+FD10361,2025-12-27,Bengaluru,Thali,47,659.21,18,2.7,5.1,Card,30,Delivered,461.45
+FD10362,2025-12-28,Ahmedabad,Thali,35,1221.71,42,3.9,12.2,Cash,9,Delivered,1111.76
+FD10363,2025-12-29,Ahmedabad,Pizza,48,633.27,26,4.6,13.2,Card,8,Cancelled,582.61
+FD10364,2025-12-30,Mumbai,Thali,55,743.34,52,4.5,4.9,Card,10,Delivered,669.01
+FD10365,2025-12-31,Surat,Sandwich,49,668.39,65,2.9,13.0,Wallet,15,Delivered,568.13
+FD10366,2026-01-01,Surat,Thali,28,248.9,50,4.2,12.9,Cash,9,Delivered,226.5
+FD10367,2026-01-02,Jaipur,Biryani,42,728.68,61,3.1,11.6,Card,16,Delivered,612.09
+FD10368,2026-01-03,Mumbai,Thali,50,389.94,55,3.0,2.6,Card,18,Delivered,319.75
+FD10369,2026-01-04,Delhi,Pizza,55,377.68,19,4.7,10.5,Card,1,Delivered,373.9
+FD10370,2026-01-05,Surat,Burger,58,249.77,27,3.1,14.2,UPI,23,Delivered,192.32
+FD10371,2026-01-06,Bengaluru,Dessert,25,612.21,37,3.2,10.4,Card,22,Delivered,477.52
+FD10372,2026-01-07,Vadodara,Biryani,28,1165.33,72,2.5,5.3,Wallet,1,Delivered,1153.68
+FD10373,2026-01-08,Mumbai,Sandwich,39,501.49,64,4.7,7.8,Cash,5,Delivered,476.42
+FD10374,2026-01-09,Vadodara,Burger,41,551.04,44,4.5,9.9,Cash,30,Delivered,385.73
+FD10375,2026-01-10,Ahmedabad,Biryani,58,1006.89,51,4.1,7.9,Card,18,Delivered,825.65
+FD10376,2026-01-11,Bengaluru,Chinese,34,390.26,39,4.4,2.2,Card,7,Cancelled,362.94
+FD10377,2026-01-12,Bengaluru,South Indian,29,1357.8,62,2.9,5.0,Card,25,Delivered,1018.35
+FD10378,2026-01-13,Ahmedabad,Chinese,49,837.86,41,3.6,12.1,Cash,28,Cancelled,603.26
+FD10379,2026-01-14,Mumbai,Thali,32,737.69,65,3.4,13.0,Cash,2,Cancelled,722.94
+FD10380,2026-01-15,Ahmedabad,Burger,33,889.79,28,2.7,2.5,UPI,25,Delivered,667.34
+FD10381,2026-01-16,Vadodara,Thali,39,349.13,71,3.7,14.3,Wallet,13,Delivered,303.74
+FD10382,2026-01-17,Jaipur,South Indian,45,966.59,62,4.8,5.3,UPI,24,Delivered,734.61
+FD10383,2026-01-18,Bengaluru,Biryani,37,621.08,73,2.6,10.1,Wallet,15,Delivered,527.92
+FD10384,2026-01-19,Pune,South Indian,50,1358.12,61,3.2,11.4,UPI,0,Delivered,1358.12
+FD10385,2026-01-20,Pune,Pizza,27,353.02,68,3.0,12.3,Cash,20,Cancelled,282.42
+FD10386,2026-01-21,Vadodara,South Indian,57,819.73,50,3.1,14.2,UPI,2,Delivered,803.34
+FD10387,2026-01-22,Delhi,Pizza,49,945.4,53,4.8,5.0,Wallet,21,Delivered,746.87
+FD10388,2026-01-23,Surat,South Indian,50,166.07,30,3.7,12.9,Card,25,Delivered,124.55
+FD10389,2026-01-24,Ahmedabad,Dessert,19,621.9,70,3.7,2.4,Wallet,17,Delivered,516.18
+FD10390,2026-01-25,Ahmedabad,Pizza,50,1131.04,36,4.4,10.7,Card,8,Delivered,1040.56
+FD10391,2026-01-26,Delhi,Burger,50,1252.12,35,2.9,11.3,Cash,5,Delivered,1189.51
+FD10392,2026-01-27,Delhi,Thali,58,552.16,68,3.7,10.3,Wallet,22,Delivered,430.68
+FD10393,2026-01-28,Vadodara,Sandwich,30,1222.06,35,3.6,4.2,UPI,20,Delivered,977.65
+FD10394,2026-01-29,Vadodara,Thali,47,1455.5,22,4.0,13.2,Wallet,24,Delivered,1106.18
+FD10395,2026-01-30,Delhi,Chinese,50,1302.49,63,5.0,2.9,Card,0,Delivered,1302.49
+FD10396,2026-01-31,Bengaluru,Thali,30,282.35,30,4.4,1.3,Cash,20,Delivered,225.88
+FD10397,2026-02-01,Vadodara,Biryani,43,1140.83,73,3.5,10.9,UPI,26,Delivered,844.21
+FD10398,2026-02-02,Jaipur,Dessert,39,561.14,69,4.6,7.4,Wallet,9,Delivered,510.64
+FD10399,2026-02-03,Vadodara,South Indian,56,1484.01,45,2.9,12.8,Card,26,Delivered,1098.17
+FD10400,2026-02-04,Ahmedabad,Chinese,19,789.8,56,2.6,6.1,UPI,5,Delivered,750.31
+FD10401,2026-02-05,Vadodara,Biryani,55,288.96,24,3.0,2.9,Cash,22,Delivered,225.39
+FD10402,2026-02-06,Bengaluru,Biryani,56,1120.76,46,3.4,12.6,UPI,11,Delivered,997.48
+FD10403,2026-02-07,Delhi,Pizza,43,565.76,73,3.8,8.5,Cash,3,Delivered,548.79
+FD10404,2026-02-08,Ahmedabad,Thali,32,1495.97,48,4.0,3.2,UPI,27,Delivered,1092.06
+FD10405,2026-02-09,Vadodara,Burger,51,1472.1,23,4.8,10.9,Wallet,12,Delivered,1295.45
+FD10406,2026-02-10,Bengaluru,Sandwich,59,1025.46,31,3.8,7.9,Card,16,Cancelled,861.39
+FD10407,2026-02-11,Jaipur,Burger,57,299.16,25,3.8,9.3,Wallet,30,Cancelled,209.41
+FD10408,2026-02-12,Vadodara,Chinese,28,1067.87,46,2.6,7.2,Wallet,26,Cancelled,790.22
+FD10409,2026-02-13,Bengaluru,Dessert,20,248.38,24,2.6,12.5,Cash,7,Delivered,230.99
+FD10410,2026-02-14,Jaipur,Burger,23,160.52,36,3.9,12.5,Cash,25,Delivered,120.39
+FD10411,2026-02-15,Delhi,South Indian,26,1255.68,71,3.6,10.8,Cash,19,Delivered,1017.1
+FD10412,2026-02-16,Vadodara,Burger,23,409.46,31,4.6,2.0,Wallet,2,Delivered,401.27
+FD10413,2026-02-17,Jaipur,Chinese,26,643.06,18,2.9,12.7,UPI,11,Delivered,572.32
+FD10414,2026-02-18,Ahmedabad,Sandwich,56,1463.37,62,2.6,10.2,UPI,6,Delivered,1375.57
+FD10415,2026-02-19,Delhi,Burger,48,584.84,66,3.6,10.6,Wallet,11,Cancelled,520.51
+FD10416,2026-02-20,Ahmedabad,South Indian,49,529.16,61,3.1,5.8,Wallet,1,Delivered,523.87
+FD10417,2026-02-21,Pune,Pizza,58,1387.13,39,2.6,13.2,Card,23,Delivered,1068.09
+FD10418,2026-02-22,Mumbai,Dessert,29,272.83,73,4.3,11.0,Cash,13,Delivered,237.36
+FD10419,2026-02-23,Vadodara,Chinese,25,1168.22,35,2.8,2.1,Cash,21,Delivered,922.89
+FD10420,2026-02-24,Jaipur,Pizza,25,1483.53,51,4.0,6.4,Wallet,22,Cancelled,1157.15
+FD10421,2026-02-25,Mumbai,Pizza,45,1363.79,52,3.2,13.4,Wallet,29,Delivered,968.29
+FD10422,2026-02-26,Mumbai,Pizza,37,1019.3,63,2.9,1.2,UPI,4,Delivered,978.53
+FD10423,2026-02-27,Jaipur,Biryani,24,553.4,15,3.4,14.4,Wallet,8,Delivered,509.13
+FD10424,2026-02-28,Delhi,Dessert,28,470.96,39,4.5,10.3,UPI,20,Cancelled,376.77
+FD10425,2026-03-01,Vadodara,Sandwich,37,1250.57,65,3.5,9.7,Wallet,10,Delivered,1125.51
+FD10426,2026-03-02,Pune,Thali,33,1334.15,50,4.4,4.4,Card,4,Delivered,1280.78
+FD10427,2026-03-03,Ahmedabad,Dessert,21,845.1,31,2.8,4.1,Card,2,Delivered,828.2
+FD10428,2026-03-04,Bengaluru,Biryani,23,457.19,55,4.4,14.2,UPI,26,Cancelled,338.32
+FD10429,2026-03-05,Ahmedabad,Thali,39,275.86,38,3.1,4.8,Cash,16,Delivered,231.72
+FD10430,2026-03-06,Bengaluru,Dessert,43,240.31,16,4.2,11.7,Card,1,Delivered,237.91
+FD10431,2026-03-07,Ahmedabad,Pizza,20,1112.33,54,3.9,6.2,UPI,23,Delivered,856.49
+FD10432,2026-03-08,Jaipur,Chinese,58,699.76,29,4.8,2.5,Wallet,30,Cancelled,489.83
+FD10433,2026-03-09,Pune,Thali,59,1369.4,46,3.5,0.7,Wallet,0,Delivered,1369.4
+FD10434,2026-03-10,Vadodara,South Indian,31,1140.75,53,2.7,8.4,UPI,6,Delivered,1072.3
+FD10435,2026-03-11,Bengaluru,South Indian,28,383.94,73,2.5,14.6,Cash,29,Delivered,272.6
+FD10436,2026-03-12,Vadodara,Burger,35,967.01,20,4.6,5.9,UPI,13,Cancelled,841.3
+FD10437,2026-03-13,Vadodara,Thali,29,721.0,15,3.8,5.7,UPI,4,Cancelled,692.16
+FD10438,2026-03-14,Vadodara,Chinese,40,916.6,61,4.4,5.5,Card,18,Delivered,751.61
+FD10439,2026-03-15,Surat,Sandwich,29,1138.54,37,3.1,8.0,UPI,27,Delivered,831.13
+FD10440,2026-03-16,Delhi,Biryani,30,1232.55,72,3.4,6.9,UPI,27,Delivered,899.76
+FD10441,2026-03-17,Ahmedabad,Pizza,42,1284.36,53,2.6,13.3,Wallet,30,Delivered,899.05
+FD10442,2026-03-18,Vadodara,Burger,36,470.49,71,4.9,7.8,Card,10,Delivered,423.44
+FD10443,2026-03-19,Ahmedabad,South Indian,53,162.94,31,4.2,7.9,Wallet,22,Cancelled,127.09
+FD10444,2026-03-20,Vadodara,Biryani,25,1140.23,48,4.8,2.5,Wallet,24,Delivered,866.57
+FD10445,2026-03-21,Bengaluru,Biryani,46,266.75,73,3.2,14.7,Cash,1,Cancelled,264.08
+FD10446,2026-03-22,Delhi,Pizza,49,554.59,55,4.0,4.1,Cash,7,Delivered,515.77
+FD10447,2026-03-23,Delhi,Sandwich,35,125.27,43,4.2,1.6,Card,8,Delivered,115.25
+FD10448,2026-03-24,Jaipur,Sandwich,23,1060.7,23,3.3,10.1,Card,26,Delivered,784.92
+FD10449,2026-03-25,Surat,Thali,35,350.64,27,4.6,9.1,Cash,2,Cancelled,343.63
+FD10450,2026-03-26,Jaipur,South Indian,36,1024.29,20,4.9,6.5,Cash,1,Delivered,1014.05
+FD10451,2026-03-27,Jaipur,Sandwich,39,1488.6,20,4.7,6.6,Cash,6,Cancelled,1399.28
+FD10452,2026-03-28,Jaipur,Chinese,54,220.29,34,4.3,11.9,Cash,4,Delivered,211.48
+FD10453,2026-03-29,Jaipur,Sandwich,49,226.37,66,3.2,3.3,Cash,20,Delivered,181.1
+FD10454,2026-03-30,Jaipur,Biryani,58,589.72,67,3.2,12.4,Wallet,25,Delivered,442.29
+FD10455,2026-03-31,Pune,Pizza,20,1315.61,17,4.9,9.9,Card,4,Delivered,1262.99
+FD10456,2026-04-01,Delhi,Chinese,45,417.43,31,2.5,6.6,Wallet,19,Delivered,338.12
+FD10457,2026-04-02,Jaipur,Thali,27,617.32,63,4.3,7.1,Wallet,12,Delivered,543.24
+FD10458,2026-04-03,Vadodara,South Indian,52,214.54,26,4.3,4.2,UPI,20,Delivered,171.63
+FD10459,2026-04-04,Delhi,Thali,46,1173.15,62,4.1,11.4,Wallet,28,Cancelled,844.67
+FD10460,2026-04-05,Delhi,Biryani,32,683.46,61,5.0,7.9,Cash,19,Delivered,553.6
+FD10461,2026-04-06,Mumbai,Chinese,50,1167.76,59,3.3,5.2,Cash,30,Cancelled,817.43
+FD10462,2026-04-07,Pune,Chinese,24,1366.98,69,3.3,9.1,UPI,28,Cancelled,984.23
+FD10463,2026-04-08,Jaipur,Chinese,29,441.21,15,2.7,14.9,UPI,5,Cancelled,419.15
+FD10464,2026-04-09,Ahmedabad,Biryani,47,1234.21,31,3.6,6.8,UPI,19,Cancelled,999.71
+FD10465,2026-04-10,Bengaluru,Biryani,38,201.55,17,3.2,13.9,UPI,17,Delivered,167.29
+FD10466,2026-04-11,Surat,Thali,48,1360.41,40,3.4,5.5,UPI,24,Delivered,1033.91
+FD10467,2026-04-12,Vadodara,Burger,41,1018.06,29,4.6,1.3,Wallet,1,Cancelled,1007.88
+FD10468,2026-04-13,Ahmedabad,Thali,37,1326.43,50,4.8,3.5,UPI,24,Delivered,1008.09
+FD10469,2026-04-14,Pune,South Indian,54,120.26,46,3.0,6.6,Wallet,25,Cancelled,90.2
+FD10470,2026-04-15,Bengaluru,Pizza,21,353.33,46,3.4,3.7,Card,5,Delivered,335.66
+FD10471,2026-04-16,Pune,Chinese,45,657.87,18,4.8,0.5,UPI,8,Cancelled,605.24
+FD10472,2026-04-17,Vadodara,Burger,37,643.71,32,2.7,13.8,UPI,24,Cancelled,489.22
+FD10473,2026-04-18,Delhi,Pizza,41,432.89,63,2.7,12.7,Wallet,2,Delivered,424.23
+FD10474,2026-04-19,Bengaluru,Burger,49,646.62,33,2.9,11.3,Card,0,Delivered,646.62
+FD10475,2026-04-20,Delhi,Sandwich,58,297.81,57,4.0,2.9,Wallet,0,Delivered,297.81
+FD10476,2026-04-21,Vadodara,Sandwich,53,689.61,66,2.9,2.2,Wallet,18,Cancelled,565.48
+FD10477,2026-04-22,Ahmedabad,Dessert,51,1227.25,49,4.9,1.5,UPI,4,Delivered,1178.16
+FD10478,2026-04-23,Vadodara,Sandwich,53,781.12,54,3.6,11.0,Cash,12,Delivered,687.39
+FD10479,2026-04-24,Ahmedabad,Thali,19,144.84,28,3.8,14.0,Cash,18,Cancelled,118.77
+FD10480,2026-04-25,Bengaluru,Sandwich,32,701.59,72,3.1,6.7,Wallet,11,Delivered,624.42
+FD10481,2026-04-26,Bengaluru,Biryani,51,157.5,47,3.7,2.2,UPI,15,Delivered,133.88
+FD10482,2026-04-27,Jaipur,Chinese,53,1453.42,28,4.2,7.9,Card,24,Delivered,1104.6
+FD10483,2026-04-28,Pune,Thali,23,295.89,48,4.4,5.6,Cash,24,Delivered,224.88
+FD10484,2026-04-29,Jaipur,Pizza,56,1096.61,69,4.4,5.9,Card,18,Delivered,899.22
+FD10485,2026-04-30,Pune,Dessert,59,1462.43,18,3.9,9.5,Cash,2,Delivered,1433.18
+FD10486,2026-05-01,Jaipur,Dessert,29,1259.93,38,4.8,10.9,UPI,11,Delivered,1121.34
+FD10487,2026-05-02,Delhi,Dessert,20,1085.06,73,4.5,2.1,Wallet,29,Cancelled,770.39
+FD10488,2026-05-03,Bengaluru,Pizza,35,1278.46,43,4.4,1.0,Card,4,Delivered,1227.32
+FD10489,2026-05-04,Ahmedabad,Pizza,57,1474.88,33,2.6,14.9,Card,1,Delivered,1460.13
+FD10490,2026-05-05,Pune,Pizza,38,977.46,20,2.5,3.9,Wallet,21,Delivered,772.19
+FD10491,2026-05-06,Vadodara,Pizza,32,891.68,71,3.0,1.3,Card,6,Delivered,838.18
+FD10492,2026-05-07,Pune,Dessert,50,986.97,47,4.2,3.3,Cash,12,Delivered,868.53
+FD10493,2026-05-08,Ahmedabad,Dessert,52,855.09,63,3.5,1.1,Wallet,24,Delivered,649.87
+FD10494,2026-05-09,Jaipur,Burger,43,996.42,54,3.5,6.2,Cash,14,Delivered,856.92
+FD10495,2026-05-10,Pune,Thali,25,740.78,33,4.7,12.1,Cash,21,Delivered,585.22
+FD10496,2026-05-11,Surat,Chinese,53,421.45,67,4.7,5.4,UPI,2,Cancelled,413.02
+FD10497,2026-05-12,Delhi,Sandwich,47,285.94,15,4.8,6.9,Cash,27,Cancelled,208.74
+FD10498,2026-05-13,Bengaluru,Sandwich,40,214.31,19,3.3,10.3,UPI,20,Delivered,171.45
+FD10499,2026-05-14,Ahmedabad,Biryani,59,483.38,41,4.2,7.9,Card,19,Delivered,391.54
+FD10500,2026-05-15,Bengaluru,Dessert,31,183.65,30,3.2,13.0,Card,30,Delivered,128.56
+FD10501,2026-05-16,Surat,Biryani,31,902.7,20,3.0,13.1,UPI,4,Delivered,866.59
+FD10502,2026-05-17,Pune,Thali,19,511.68,54,3.0,0.6,Cash,23,Delivered,393.99
+FD10503,2026-05-18,Pune,Thali,54,1257.86,27,3.4,11.8,Wallet,7,Delivered,1169.81
+FD10504,2026-05-19,Vadodara,Biryani,22,222.45,62,3.6,7.2,Wallet,21,Delivered,175.74
+FD10505,2026-05-20,Surat,Dessert,55,432.37,49,4.6,14.8,UPI,0,Delivered,432.37
+FD10506,2026-05-21,Ahmedabad,Biryani,58,1127.74,33,2.8,7.5,Card,7,Delivered,1048.8
+FD10507,2026-05-22,Vadodara,Sandwich,31,946.36,26,4.3,14.8,Card,23,Cancelled,728.7
+FD10508,2026-05-23,Delhi,Burger,56,209.0,30,3.8,11.4,Wallet,17,Cancelled,173.47
+FD10509,2026-05-24,Vadodara,Sandwich,42,1330.59,73,3.2,4.1,UPI,19,Delivered,1077.78
+FD10510,2026-05-25,Mumbai,South Indian,37,1330.62,57,3.7,8.3,Wallet,27,Delivered,971.35
+FD10511,2026-05-26,Ahmedabad,Dessert,19,575.96,24,3.2,14.9,Cash,15,Delivered,489.57
+FD10512,2026-05-27,Mumbai,Dessert,56,589.76,39,4.0,12.9,Cash,17,Delivered,489.5
+FD10513,2026-05-28,Surat,Chinese,23,1484.86,34,3.6,1.9,UPI,19,Delivered,1202.74
+FD10514,2026-05-29,Jaipur,Pizza,34,984.12,45,2.9,10.7,UPI,11,Cancelled,875.87
+FD10515,2026-05-30,Mumbai,South Indian,42,853.22,18,2.8,5.5,Cash,12,Delivered,750.83
+FD10516,2026-05-31,Delhi,Thali,45,1276.65,58,3.9,0.6,Card,12,Cancelled,1123.45
+FD10517,2026-06-01,Vadodara,Dessert,19,513.7,37,4.8,6.4,UPI,9,Delivered,467.47
+FD10518,2026-06-02,Jaipur,Biryani,52,712.27,16,3.4,3.9,Cash,6,Cancelled,669.53
+FD10519,2026-06-03,Vadodara,South Indian,54,489.53,70,4.3,12.4,Cash,24,Cancelled,372.04
+FD10520,2026-06-04,Mumbai,Chinese,22,1209.04,36,4.1,5.4,Card,13,Cancelled,1051.86
+FD10521,2026-06-05,Vadodara,Thali,18,911.22,65,4.8,12.5,Card,29,Delivered,646.97
+FD10522,2026-06-06,Surat,Pizza,57,1029.18,71,4.6,0.5,Card,23,Delivered,792.47
+FD10523,2026-06-07,Jaipur,Pizza,29,468.18,51,3.9,5.0,Card,15,Delivered,397.95
+FD10524,2026-06-08,Surat,Chinese,53,423.91,22,4.1,4.0,Wallet,14,Cancelled,364.56
+FD10525,2026-06-09,Mumbai,Chinese,40,793.96,21,4.7,3.9,Card,11,Cancelled,706.62
+FD10526,2026-06-10,Surat,Biryani,48,1137.84,28,3.5,1.5,Wallet,8,Cancelled,1046.81
+FD10527,2026-06-11,Delhi,Dessert,28,844.83,70,3.3,3.2,UPI,7,Delivered,785.69
+FD10528,2026-06-12,Mumbai,Pizza,27,165.05,69,2.5,8.6,Cash,17,Delivered,136.99
+FD10529,2026-06-13,Mumbai,Thali,20,1318.6,17,4.6,4.7,Wallet,22,Delivered,1028.51
+FD10530,2026-06-14,Mumbai,South Indian,31,209.27,64,4.5,6.6,UPI,17,Delivered,173.69
+FD10531,2026-06-15,Ahmedabad,Thali,33,1439.04,30,2.8,6.0,UPI,12,Cancelled,1266.36
+FD10532,2026-06-16,Vadodara,Burger,27,154.7,69,3.9,13.2,Wallet,27,Delivered,112.93
+FD10533,2026-06-17,Ahmedabad,Burger,46,1078.34,33,3.7,13.6,UPI,26,Delivered,797.97
+FD10534,2026-06-18,Ahmedabad,Chinese,27,233.45,65,2.8,7.6,UPI,17,Delivered,193.76
+FD10535,2026-06-19,Delhi,Biryani,29,1376.73,32,5.0,5.3,Wallet,14,Delivered,1183.99
+FD10536,2026-06-20,Jaipur,Burger,47,760.92,66,3.0,2.0,UPI,3,Delivered,738.09
+FD10537,2026-06-21,Vadodara,Pizza,58,309.78,30,2.7,14.3,Card,16,Delivered,260.22
+FD10538,2026-06-22,Surat,Thali,18,590.33,22,4.0,1.4,Card,30,Delivered,413.23
+FD10539,2026-06-23,Pune,Thali,22,347.46,74,4.3,4.8,Cash,4,Delivered,333.56
+FD10540,2026-06-24,Mumbai,Chinese,37,355.4,47,2.6,4.8,UPI,21,Delivered,280.77
+FD10541,2026-06-25,Surat,Dessert,25,1428.39,63,4.1,5.1,Cash,15,Delivered,1214.13
+FD10542,2026-06-26,Mumbai,Dessert,60,734.44,26,3.8,2.9,Card,8,Delivered,675.68
+FD10543,2026-06-27,Delhi,South Indian,29,1208.55,67,2.8,11.9,Card,9,Delivered,1099.78
+FD10544,2026-06-28,Mumbai,Chinese,18,1002.66,25,2.9,2.3,Card,23,Cancelled,772.05
+FD10545,2026-06-29,Ahmedabad,Sandwich,37,1053.47,19,3.9,9.7,UPI,17,Delivered,874.38
+FD10546,2026-06-30,Vadodara,South Indian,45,301.74,41,3.2,2.3,UPI,16,Cancelled,253.46
+FD10547,2026-07-01,Pune,Sandwich,60,443.17,26,4.8,1.5,Card,17,Delivered,367.83
+FD10548,2026-07-02,Bengaluru,Dessert,54,1205.72,31,4.5,13.7,Cash,6,Delivered,1133.38
+FD10549,2026-07-03,Mumbai,Chinese,54,1459.66,20,5.0,3.3,Cash,3,Delivered,1415.87
+FD10550,2026-07-04,Surat,Sandwich,29,482.49,47,3.1,12.4,Wallet,25,Delivered,361.87
+FD10551,2026-07-05,Ahmedabad,Chinese,54,494.76,19,4.9,8.4,Card,4,Delivered,474.97
+FD10552,2026-07-06,Bengaluru,Chinese,45,772.6,71,3.6,1.6,Cash,27,Delivered,564.0
+FD10553,2026-07-07,Pune,Dessert,32,1477.7,42,3.4,14.4,Card,22,Delivered,1152.61
+FD10554,2026-07-08,Bengaluru,South Indian,23,491.16,28,2.6,4.1,Cash,15,Delivered,417.49
+FD10555,2026-07-09,Ahmedabad,South Indian,37,681.62,19,2.6,13.0,Wallet,2,Delivered,667.99
+FD10556,2026-07-10,Vadodara,Chinese,31,1350.24,68,4.2,2.9,Wallet,25,Delivered,1012.68
+FD10557,2026-07-11,Vadodara,Burger,19,124.03,70,3.6,12.9,Card,17,Delivered,102.94
+FD10558,2026-07-12,Jaipur,Biryani,26,174.88,73,3.1,0.7,Cash,28,Cancelled,125.91
+FD10559,2026-07-13,Vadodara,Dessert,54,953.62,47,4.0,7.9,UPI,22,Delivered,743.82
+FD10560,2026-07-14,Jaipur,Biryani,37,1372.18,64,3.1,11.7,Wallet,20,Delivered,1097.74
+FD10561,2026-07-15,Bengaluru,Biryani,43,449.62,62,3.9,14.1,Card,13,Delivered,391.17
+FD10562,2026-07-16,Delhi,South Indian,46,768.11,55,3.4,13.7,Card,14,Cancelled,660.57
+FD10563,2026-07-17,Surat,South Indian,18,741.64,33,4.6,12.4,Cash,16,Delivered,622.98
+FD10564,2026-07-18,Surat,Burger,52,772.7,36,4.6,13.4,Card,0,Delivered,772.7
+FD10565,2026-07-19,Bengaluru,Biryani,23,979.08,19,3.7,3.4,Wallet,24,Cancelled,744.1
+FD10566,2026-07-20,Mumbai,Biryani,54,768.25,73,3.4,4.6,Card,20,Delivered,614.6
+FD10567,2026-07-21,Mumbai,Chinese,22,737.51,16,3.4,4.7,Card,16,Delivered,619.51
+FD10568,2026-07-22,Vadodara,South Indian,50,774.52,44,4.5,6.0,UPI,22,Cancelled,604.13
+FD10569,2026-07-23,Surat,Biryani,31,935.4,61,3.3,6.2,UPI,24,Delivered,710.9
+FD10570,2026-07-24,Surat,Thali,29,861.07,53,3.0,8.4,Wallet,10,Delivered,774.96
+FD10571,2026-07-25,Jaipur,Burger,59,1298.71,18,2.7,2.8,Cash,16,Delivered,1090.92
+FD10572,2026-07-26,Delhi,Sandwich,37,188.31,47,3.7,10.5,UPI,25,Delivered,141.23
+FD10573,2026-07-27,Ahmedabad,Thali,41,1269.98,27,3.7,2.9,Cash,13,Delivered,1104.88
+FD10574,2026-07-28,Mumbai,Thali,60,1284.62,34,4.6,5.0,Wallet,28,Delivered,924.93
+FD10575,2026-07-29,Surat,Sandwich,51,513.17,68,3.1,7.8,UPI,19,Cancelled,415.67
+FD10576,2026-07-30,Jaipur,Dessert,42,758.74,21,3.5,12.0,Cash,29,Delivered,538.71
+FD10577,2026-07-31,Pune,Dessert,46,725.18,29,4.5,11.2,UPI,18,Delivered,594.65
+FD10578,2026-08-01,Jaipur,Burger,56,421.54,37,4.6,9.9,Wallet,20,Cancelled,337.23
+FD10579,2026-08-02,Mumbai,Thali,48,667.58,28,3.5,2.8,Wallet,6,Delivered,627.53
+FD10580,2026-08-03,Mumbai,Biryani,60,181.26,37,3.6,8.4,UPI,23,Cancelled,139.57
+FD10581,2026-08-04,Jaipur,South Indian,40,503.39,33,3.3,1.8,Cash,12,Delivered,442.98
+FD10582,2026-08-05,Ahmedabad,Burger,55,1247.02,68,4.8,6.0,Card,17,Delivered,1035.03
+FD10583,2026-08-06,Bengaluru,Chinese,37,512.7,43,2.8,6.5,Card,22,Delivered,399.91
+FD10584,2026-08-07,Mumbai,Sandwich,40,1249.13,70,4.8,1.1,UPI,29,Delivered,886.88
+FD10585,2026-08-08,Jaipur,Thali,33,853.61,34,4.2,4.5,Cash,13,Delivered,742.64
+FD10586,2026-08-09,Surat,Burger,59,1334.21,43,3.8,14.4,Card,0,Delivered,1334.21
+FD10587,2026-08-10,Jaipur,Pizza,25,913.2,38,2.6,14.3,Wallet,6,Cancelled,858.41
+FD10588,2026-08-11,Delhi,Pizza,38,160.94,32,3.7,5.6,Cash,7,Delivered,149.67
+FD10589,2026-08-12,Bengaluru,Dessert,18,1052.08,24,3.5,1.1,Card,17,Cancelled,873.23
+FD10590,2026-08-13,Pune,Sandwich,25,181.9,55,2.9,3.1,Cash,8,Delivered,167.35
+FD10591,2026-08-14,Ahmedabad,South Indian,46,741.82,71,4.1,6.2,UPI,0,Delivered,741.82
+FD10592,2026-08-15,Vadodara,Biryani,49,1402.61,22,4.9,14.2,Cash,28,Delivered,1009.88
+FD10593,2026-08-16,Pune,South Indian,55,347.98,40,3.9,2.5,Card,21,Delivered,274.9
+FD10594,2026-08-17,Bengaluru,South Indian,22,658.02,43,4.3,11.6,UPI,16,Delivered,552.74
+FD10595,2026-08-18,Bengaluru,South Indian,39,1127.21,24,2.7,2.1,Cash,18,Delivered,924.31
+FD10596,2026-08-19,Bengaluru,Sandwich,51,1337.52,31,3.5,14.7,Wallet,26,Delivered,989.76
+FD10597,2026-08-20,Pune,South Indian,18,1045.9,16,2.8,6.0,Card,5,Cancelled,993.6
+FD10598,2026-08-21,Surat,Chinese,43,476.28,20,4.0,11.7,UPI,2,Delivered,466.75
+FD10599,2026-08-22,Bengaluru,Sandwich,60,1050.96,72,4.8,5.5,Cash,23,Delivered,809.24
+FD10600,2026-08-23,Jaipur,Chinese,27,529.48,19,4.2,9.6,Wallet,4,Delivered,508.3
+FD10601,2026-08-24,Pune,Sandwich,47,1111.43,42,2.7,3.3,Card,1,Delivered,1100.32
+FD10602,2026-08-25,Vadodara,Dessert,35,1436.57,55,3.4,2.6,Wallet,19,Delivered,1163.62
+FD10603,2026-08-26,Bengaluru,Burger,34,1115.52,19,3.9,14.1,Cash,24,Cancelled,847.8
+FD10604,2026-08-27,Jaipur,Pizza,43,1310.78,32,3.5,13.8,Cash,3,Delivered,1271.46
+FD10605,2026-08-28,Surat,South Indian,25,122.9,40,4.6,13.4,UPI,9,Delivered,111.84
+FD10606,2026-08-29,Delhi,Dessert,57,1110.25,34,4.5,9.6,Wallet,9,Delivered,1010.33
+FD10607,2026-08-30,Surat,Burger,29,1264.83,55,4.0,12.2,UPI,23,Delivered,973.92
+FD10608,2026-08-31,Vadodara,Pizza,44,175.97,63,3.4,1.5,Card,20,Delivered,140.78
+FD10609,2026-09-01,Bengaluru,Thali,25,1322.8,41,3.1,5.4,UPI,10,Delivered,1190.52
+FD10610,2026-09-02,Vadodara,Biryani,42,474.24,63,2.8,5.0,Card,26,Delivered,350.94
+FD10611,2026-09-03,Pune,Chinese,21,1038.1,26,3.4,9.7,Cash,15,Delivered,882.38
+FD10612,2026-09-04,Mumbai,Thali,50,1224.49,21,3.5,5.7,Cash,25,Cancelled,918.37
+FD10613,2026-09-05,Bengaluru,Sandwich,18,1034.48,73,4.2,2.7,Wallet,28,Delivered,744.83
+FD10614,2026-09-06,Mumbai,Pizza,36,247.35,17,4.1,9.1,Card,28,Delivered,178.09
+FD10615,2026-09-07,Jaipur,Thali,48,942.92,24,2.7,12.3,Cash,29,Cancelled,669.47
+FD10616,2026-09-08,Delhi,Biryani,33,878.43,48,3.5,6.0,Wallet,30,Delivered,614.9
+FD10617,2026-09-09,Ahmedabad,Dessert,31,1362.44,39,3.0,2.4,Wallet,16,Delivered,1144.45
+FD10618,2026-09-10,Vadodara,Pizza,22,677.85,49,2.9,3.4,UPI,15,Delivered,576.17
+FD10619,2026-09-11,Surat,Thali,58,563.09,30,4.6,3.9,Wallet,6,Cancelled,529.3
+FD10620,2026-09-12,Delhi,Chinese,43,1154.79,16,2.6,4.8,Cash,15,Delivered,981.57
+FD10621,2026-09-13,Bengaluru,Chinese,45,689.49,74,3.5,9.8,UPI,2,Delivered,675.7
+FD10622,2026-09-14,Mumbai,Burger,19,1011.61,38,2.9,9.2,Card,25,Delivered,758.71
+FD10623,2026-09-15,Surat,Thali,23,1012.1,24,4.7,10.6,Card,15,Delivered,860.28
+FD10624,2026-09-16,Mumbai,South Indian,26,1345.49,52,3.9,5.8,Cash,7,Delivered,1251.31
+FD10625,2026-09-17,Pune,Thali,50,946.2,36,3.1,12.4,Cash,29,Delivered,671.8
+FD10626,2026-09-18,Mumbai,Dessert,58,812.97,40,3.8,3.5,UPI,11,Cancelled,723.54
+FD10627,2026-09-19,Pune,Pizza,42,311.64,57,4.3,7.3,UPI,2,Delivered,305.41
+FD10628,2026-09-20,Jaipur,Pizza,30,279.72,69,4.9,12.1,Cash,16,Delivered,234.96
+FD10629,2026-09-21,Surat,Dessert,26,332.96,53,3.1,3.1,Cash,20,Cancelled,266.37
+FD10630,2026-09-22,Surat,Thali,30,357.15,41,4.7,2.1,Card,17,Cancelled,296.43
+FD10631,2026-09-23,Ahmedabad,Dessert,48,1000.27,43,4.8,13.3,Card,10,Cancelled,900.24
+FD10632,2026-09-24,Bengaluru,Biryani,58,1142.55,61,4.8,5.5,Card,3,Cancelled,1108.27
+FD10633,2026-09-25,Pune,Sandwich,28,851.39,52,4.1,10.4,Cash,15,Delivered,723.68
+FD10634,2026-09-26,Ahmedabad,Dessert,21,1264.04,34,4.1,0.9,Wallet,16,Delivered,1061.79
+FD10635,2026-09-27,Mumbai,Chinese,51,1487.94,41,3.5,10.5,Cash,8,Delivered,1368.9
+FD10636,2026-09-28,Mumbai,Dessert,55,1251.62,55,4.4,5.1,Cash,5,Delivered,1189.04
+FD10637,2026-09-29,Ahmedabad,Pizza,21,1078.94,68,3.8,1.3,Card,23,Delivered,830.78
+FD10638,2026-09-30,Surat,Chinese,55,854.84,34,4.2,9.3,Cash,26,Delivered,632.58
+FD10639,2026-10-01,Mumbai,Pizza,36,739.42,58,3.6,4.0,UPI,19,Delivered,598.93
+FD10640,2026-10-02,Vadodara,Burger,23,236.46,33,4.3,6.1,Cash,24,Cancelled,179.71
+FD10641,2026-10-03,Jaipur,South Indian,51,671.13,34,4.6,1.7,Cash,1,Delivered,664.42
+FD10642,2026-10-04,Jaipur,Pizza,35,1375.99,49,2.9,2.6,Cash,8,Cancelled,1265.91
+FD10643,2026-10-05,Vadodara,Chinese,30,1235.07,61,4.6,4.8,Cash,27,Delivered,901.6
+FD10644,2026-10-06,Ahmedabad,Burger,58,418.15,16,3.9,1.8,Wallet,20,Delivered,334.52
+FD10645,2026-10-07,Vadodara,Pizza,40,763.92,44,4.6,13.7,Cash,28,Cancelled,550.02
+FD10646,2026-10-08,Pune,Biryani,36,1247.08,67,3.6,0.6,UPI,5,Delivered,1184.73
+FD10647,2026-10-09,Pune,Dessert,28,212.99,48,3.4,7.5,UPI,2,Cancelled,208.73
+FD10648,2026-10-10,Ahmedabad,South Indian,18,654.6,36,4.8,2.3,Cash,19,Delivered,530.23
+FD10649,2026-10-11,Vadodara,Pizza,41,1295.54,17,3.1,5.0,Card,5,Delivered,1230.76
+FD10650,2026-10-12,Pune,Burger,24,677.38,20,4.6,13.9,Wallet,6,Delivered,636.74
+FD10651,2026-10-13,Surat,Biryani,42,227.11,29,3.7,2.8,Cash,0,Delivered,227.11
+FD10652,2026-10-14,Vadodara,Thali,38,868.7,41,3.8,14.5,Cash,22,Delivered,677.59
+FD10653,2026-10-15,Surat,Burger,32,1309.2,24,3.3,3.5,Cash,0,Delivered,1309.2
+FD10654,2026-10-16,Pune,Dessert,18,934.59,23,3.9,11.3,Card,4,Delivered,897.21
+FD10655,2026-10-17,Jaipur,Burger,29,432.27,47,3.3,8.4,Card,5,Delivered,410.66
+FD10656,2026-10-18,Pune,Biryani,24,650.25,46,2.6,13.3,Card,12,Delivered,572.22
+FD10657,2026-10-19,Surat,Burger,32,741.17,62,3.2,8.5,Wallet,1,Delivered,733.76
+FD10658,2026-10-20,Delhi,Biryani,38,919.39,20,2.5,8.3,UPI,14,Delivered,790.68
+FD10659,2026-10-21,Bengaluru,Pizza,36,1167.9,55,4.9,3.3,Wallet,14,Cancelled,1004.39
+FD10660,2026-10-22,Mumbai,Sandwich,46,256.45,73,4.9,2.9,Card,12,Delivered,225.68
+FD10661,2026-10-23,Vadodara,Biryani,42,1347.72,50,3.5,13.8,UPI,25,Delivered,1010.79
+FD10662,2026-10-24,Delhi,Biryani,50,136.99,73,4.3,5.3,UPI,24,Delivered,104.11
+FD10663,2026-10-25,Pune,South Indian,49,630.67,74,3.4,5.9,Card,13,Cancelled,548.68
+FD10664,2026-10-26,Jaipur,Biryani,52,157.84,16,4.2,11.5,Card,25,Delivered,118.38
+FD10665,2026-10-27,Ahmedabad,Biryani,55,662.3,43,4.5,5.4,Wallet,21,Delivered,523.22
+FD10666,2026-10-28,Pune,Thali,43,845.62,18,4.9,14.3,Card,6,Delivered,794.88
+FD10667,2026-10-29,Jaipur,Sandwich,28,826.12,15,3.5,11.2,UPI,13,Delivered,718.72
+FD10668,2026-10-30,Bengaluru,Pizza,52,348.57,33,4.5,9.2,Cash,30,Delivered,244.0
+FD10669,2026-10-31,Pune,Dessert,25,1011.12,40,3.2,13.3,Card,25,Cancelled,758.34
+FD10670,2026-11-01,Surat,South Indian,31,181.79,39,5.0,1.2,Card,30,Delivered,127.25
+FD10671,2026-11-02,Ahmedabad,Thali,27,1171.43,24,2.6,4.2,Wallet,23,Delivered,902.0
+FD10672,2026-11-03,Jaipur,Chinese,19,1426.37,67,4.0,7.2,Wallet,26,Delivered,1055.51
+FD10673,2026-11-04,Jaipur,Sandwich,26,588.88,29,4.1,3.8,Card,30,Cancelled,412.22
+FD10674,2026-11-05,Jaipur,Pizza,20,833.79,73,4.2,11.3,UPI,28,Delivered,600.33
+FD10675,2026-11-06,Bengaluru,Pizza,38,642.9,36,2.8,13.8,UPI,9,Delivered,585.04
+FD10676,2026-11-07,Pune,Chinese,43,129.26,65,4.8,6.6,Cash,16,Delivered,108.58
+FD10677,2026-11-08,Bengaluru,Dessert,25,652.51,62,3.0,5.5,Card,13,Delivered,567.68
+FD10678,2026-11-09,Vadodara,Biryani,19,1212.57,35,4.1,14.4,Wallet,7,Delivered,1127.69
+FD10679,2026-11-10,Mumbai,Thali,23,942.46,73,3.1,7.0,UPI,3,Cancelled,914.19
+FD10680,2026-11-11,Mumbai,Burger,45,259.74,70,3.3,7.6,Cash,25,Delivered,194.8
+FD10681,2026-11-12,Vadodara,South Indian,46,1289.05,36,3.9,5.6,Card,15,Delivered,1095.69
+FD10682,2026-11-13,Pune,Burger,43,852.9,50,3.5,13.7,UPI,23,Delivered,656.73
+FD10683,2026-11-14,Surat,Chinese,42,1281.58,48,2.9,8.7,Card,12,Delivered,1127.79
+FD10684,2026-11-15,Bengaluru,Pizza,29,920.71,44,2.9,11.6,Card,30,Cancelled,644.5
+FD10685,2026-11-16,Ahmedabad,Dessert,22,892.37,39,3.5,12.3,UPI,21,Delivered,704.97
+FD10686,2026-11-17,Jaipur,Pizza,51,265.26,59,4.4,5.5,UPI,26,Delivered,196.29
+FD10687,2026-11-18,Jaipur,South Indian,54,350.96,42,4.7,6.8,UPI,24,Delivered,266.73
+FD10688,2026-11-19,Pune,Pizza,32,1461.39,15,2.7,12.8,Card,26,Delivered,1081.43
+FD10689,2026-11-20,Surat,Pizza,53,435.31,63,3.5,5.8,Card,19,Cancelled,352.6
+FD10690,2026-11-21,Mumbai,South Indian,32,1468.88,59,2.8,12.0,Cash,17,Cancelled,1219.17
+FD10691,2026-11-22,Mumbai,Thali,60,854.04,18,2.5,14.1,Wallet,13,Delivered,743.01
+FD10692,2026-11-23,Jaipur,Thali,40,307.39,21,4.2,9.5,Card,17,Cancelled,255.13
+FD10693,2026-11-24,Pune,South Indian,23,257.04,63,4.0,11.3,Wallet,4,Cancelled,246.76
+FD10694,2026-11-25,Bengaluru,Dessert,60,408.23,23,2.9,12.2,UPI,25,Cancelled,306.17
+FD10695,2026-11-26,Mumbai,Chinese,38,1397.38,50,3.1,12.8,Card,8,Cancelled,1285.59
+FD10696,2026-11-27,Bengaluru,Sandwich,40,691.53,33,2.6,6.2,Cash,27,Cancelled,504.82
+FD10697,2026-11-28,Surat,Pizza,60,665.7,15,4.6,1.2,Cash,2,Delivered,652.39
+FD10698,2026-11-29,Mumbai,Dessert,33,552.22,24,4.9,6.3,Wallet,7,Delivered,513.56
+FD10699,2026-11-30,Mumbai,Pizza,32,322.95,50,2.8,10.3,UPI,19,Delivered,261.59
+FD10700,2026-12-01,Delhi,Sandwich,42,793.23,23,3.1,7.0,Wallet,21,Cancelled,626.65
+FD10701,2026-12-02,Mumbai,Chinese,53,299.47,59,4.7,11.4,UPI,9,Delivered,272.52
+FD10702,2026-12-03,Vadodara,Thali,28,1272.96,60,4.8,5.7,Cash,21,Delivered,1005.64
+FD10703,2026-12-04,Ahmedabad,Dessert,32,631.15,56,3.5,9.7,Wallet,18,Delivered,517.54
+FD10704,2026-12-05,Vadodara,Biryani,21,637.23,46,2.6,3.2,Cash,29,Cancelled,452.43
+FD10705,2026-12-06,Pune,Biryani,38,774.13,46,2.6,11.4,Cash,20,Delivered,619.3
+FD10706,2026-12-07,Pune,Sandwich,30,732.9,20,3.9,8.4,UPI,27,Cancelled,535.02
+FD10707,2026-12-08,Bengaluru,Biryani,39,1492.9,62,3.5,3.5,Wallet,2,Delivered,1463.04
+FD10708,2026-12-09,Vadodara,Thali,36,872.63,52,2.6,4.7,Wallet,10,Delivered,785.37
+FD10709,2026-12-10,Vadodara,Sandwich,51,241.72,31,4.0,11.4,Cash,30,Delivered,169.2
+FD10710,2026-12-11,Vadodara,Thali,31,957.49,24,2.5,7.5,Cash,10,Delivered,861.74
+FD10711,2026-12-12,Surat,Chinese,21,329.19,64,4.5,3.6,UPI,30,Delivered,230.43
+FD10712,2026-12-13,Mumbai,Pizza,44,162.69,41,3.3,14.5,Card,16,Delivered,136.66
+FD10713,2026-12-14,Ahmedabad,Chinese,46,1459.62,68,2.6,10.9,Card,15,Delivered,1240.68
+FD10714,2026-12-15,Bengaluru,Chinese,45,1187.48,64,4.0,14.4,Cash,6,Delivered,1116.23
+FD10715,2026-12-16,Vadodara,Thali,52,1472.55,49,3.5,6.7,Card,3,Cancelled,1428.37
+FD10716,2026-12-17,Vadodara,Sandwich,25,779.47,66,4.9,7.4,Card,29,Delivered,553.42
+FD10717,2026-12-18,Delhi,Sandwich,33,854.52,73,3.9,13.5,Card,22,Cancelled,666.53
+FD10718,2026-12-19,Bengaluru,Biryani,59,352.3,35,3.2,8.1,Card,18,Cancelled,288.89
+FD10719,2026-12-20,Vadodara,Burger,53,460.73,39,4.3,10.8,Cash,11,Cancelled,410.05
+FD10720,2026-12-21,Bengaluru,Pizza,47,1277.2,42,3.2,4.2,Card,14,Cancelled,1098.39
+FD10721,2026-12-22,Mumbai,Thali,35,611.54,61,4.8,7.0,Card,30,Delivered,428.08
+FD10722,2026-12-23,Delhi,Biryani,19,1261.0,29,3.4,2.3,UPI,10,Delivered,1134.9
+FD10723,2026-12-24,Bengaluru,Dessert,30,1098.44,18,3.9,3.5,Cash,4,Cancelled,1054.5
+FD10724,2026-12-25,Ahmedabad,Burger,21,364.5,43,2.6,0.5,Wallet,4,Delivered,349.92
+FD10725,2026-12-26,Ahmedabad,Burger,43,820.28,73,3.6,1.1,Wallet,14,Delivered,705.44
+FD10726,2026-12-27,Pune,Thali,42,1054.79,23,4.6,14.7,UPI,28,Delivered,759.45
+FD10727,2026-12-28,Delhi,South Indian,47,444.35,41,4.5,4.0,UPI,17,Delivered,368.81
+FD10728,2026-12-29,Delhi,Pizza,28,1266.35,40,3.1,10.1,Cash,10,Cancelled,1139.71
+FD10729,2026-12-30,Pune,Burger,24,871.86,33,3.1,12.7,Wallet,25,Delivered,653.9
+FD10730,2026-12-31,Bengaluru,Thali,48,348.03,70,4.5,8.5,Card,11,Delivered,309.75
+FD10731,2027-01-01,Delhi,Thali,27,924.52,42,4.8,2.7,UPI,1,Delivered,915.27
+FD10732,2027-01-02,Ahmedabad,Biryani,56,1499.61,31,2.7,11.1,Wallet,19,Delivered,1214.68
+FD10733,2027-01-03,Ahmedabad,Dessert,30,327.72,57,3.6,9.2,Cash,14,Delivered,281.84
+FD10734,2027-01-04,Vadodara,South Indian,48,1247.12,71,3.3,11.1,Card,19,Delivered,1010.17
+FD10735,2027-01-05,Mumbai,Pizza,24,406.09,55,4.7,11.7,Cash,3,Delivered,393.91
+FD10736,2027-01-06,Delhi,Sandwich,59,1199.7,56,2.7,14.6,UPI,21,Delivered,947.76
+FD10737,2027-01-07,Bengaluru,Chinese,59,1133.72,64,3.0,8.8,Wallet,17,Delivered,940.99
+FD10738,2027-01-08,Pune,Dessert,53,534.68,34,4.4,5.5,Wallet,5,Cancelled,507.95
+FD10739,2027-01-09,Pune,Dessert,37,569.64,59,2.6,9.9,Wallet,22,Delivered,444.32
+FD10740,2027-01-10,Bengaluru,Biryani,21,1213.68,54,3.7,1.5,Wallet,26,Delivered,898.12
+FD10741,2027-01-11,Surat,Sandwich,24,756.79,53,3.6,13.5,Card,25,Cancelled,567.59
+FD10742,2027-01-12,Jaipur,Burger,18,1128.53,63,3.3,2.2,Card,18,Cancelled,925.39
+FD10743,2027-01-13,Mumbai,Burger,59,324.22,67,3.5,5.3,Cash,10,Delivered,291.8
+FD10744,2027-01-14,Pune,Biryani,30,1296.53,37,3.8,12.3,Card,27,Delivered,946.47
+FD10745,2027-01-15,Delhi,Thali,39,1101.02,61,2.9,9.2,UPI,23,Delivered,847.79
+FD10746,2027-01-16,Mumbai,Burger,38,1371.58,46,3.9,6.2,UPI,1,Delivered,1357.86
+FD10747,2027-01-17,Delhi,South Indian,39,302.67,66,4.5,7.4,Wallet,26,Cancelled,223.98
+FD10748,2027-01-18,Surat,Pizza,45,938.36,61,4.4,12.9,UPI,7,Cancelled,872.67
+FD10749,2027-01-19,Ahmedabad,Dessert,26,946.79,47,2.9,5.4,Cash,28,Delivered,681.69
+FD10750,2027-01-20,Mumbai,Dessert,43,607.78,71,2.9,13.1,Card,10,Delivered,547.0
+FD10751,2027-01-21,Vadodara,South Indian,26,752.68,60,3.2,1.8,Card,4,Delivered,722.57
+FD10752,2027-01-22,Pune,Sandwich,32,172.41,19,3.4,11.8,Card,17,Delivered,143.1
+FD10753,2027-01-23,Mumbai,Burger,27,1149.29,57,3.5,12.8,UPI,22,Delivered,896.45
+FD10754,2027-01-24,Mumbai,Dessert,41,878.07,62,4.2,3.1,Card,29,Delivered,623.43
+FD10755,2027-01-25,Mumbai,Chinese,59,199.68,48,2.6,6.7,Wallet,17,Delivered,165.73
+FD10756,2027-01-26,Jaipur,Sandwich,25,1059.44,54,2.6,2.9,Wallet,13,Cancelled,921.71
+FD10757,2027-01-27,Mumbai,Pizza,41,764.16,25,3.5,10.7,Wallet,21,Delivered,603.69
+FD10758,2027-01-28,Delhi,Pizza,33,167.56,64,4.2,8.3,UPI,9,Delivered,152.48
+FD10759,2027-01-29,Ahmedabad,Dessert,43,1458.06,17,3.0,9.7,Card,2,Cancelled,1428.9
+FD10760,2027-01-30,Surat,Biryani,44,1429.77,72,4.1,3.3,UPI,8,Cancelled,1315.39
+FD10761,2027-01-31,Bengaluru,Sandwich,54,827.81,47,3.1,3.6,Card,2,Delivered,811.25
+FD10762,2027-02-01,Mumbai,Dessert,21,249.27,25,4.7,1.1,Cash,10,Delivered,224.34
+FD10763,2027-02-02,Pune,Biryani,41,1161.38,30,4.7,5.2,Cash,30,Delivered,812.97
+FD10764,2027-02-03,Mumbai,Dessert,36,798.86,32,3.2,8.6,UPI,11,Delivered,710.99
+FD10765,2027-02-04,Pune,Chinese,53,537.38,44,3.1,12.9,Wallet,11,Delivered,478.27
+FD10766,2027-02-05,Delhi,Sandwich,56,798.16,62,3.5,10.2,UPI,2,Cancelled,782.2
+FD10767,2027-02-06,Pune,Thali,27,840.97,69,3.1,6.8,Wallet,20,Delivered,672.78
+FD10768,2027-02-07,Vadodara,Pizza,42,896.54,24,4.2,14.3,Card,6,Delivered,842.75
+FD10769,2027-02-08,Bengaluru,Dessert,35,728.89,32,4.6,10.9,Wallet,13,Cancelled,634.13
+FD10770,2027-02-09,Ahmedabad,Chinese,36,955.94,52,4.2,14.0,Wallet,23,Delivered,736.07
+FD10771,2027-02-10,Pune,Biryani,53,1387.85,33,4.6,8.2,Card,27,Delivered,1013.13
+FD10772,2027-02-11,Pune,Biryani,27,619.93,50,3.5,4.3,Cash,10,Delivered,557.94
+FD10773,2027-02-12,Ahmedabad,Pizza,50,1121.49,73,2.9,1.3,Card,6,Delivered,1054.2
+FD10774,2027-02-13,Bengaluru,South Indian,22,1354.34,27,4.3,11.0,UPI,24,Delivered,1029.3
+FD10775,2027-02-14,Mumbai,Dessert,52,749.25,70,3.4,2.3,UPI,20,Cancelled,599.4
+FD10776,2027-02-15,Pune,Sandwich,51,731.97,60,4.2,4.9,UPI,9,Delivered,666.09
+FD10777,2027-02-16,Ahmedabad,Burger,50,950.92,17,3.2,8.2,UPI,10,Delivered,855.83
+FD10778,2027-02-17,Vadodara,Biryani,38,936.14,24,2.7,8.7,UPI,14,Delivered,805.08
+FD10779,2027-02-18,Vadodara,Sandwich,34,1233.09,52,5.0,9.2,Cash,18,Delivered,1011.13
+FD10780,2027-02-19,Delhi,Sandwich,39,777.55,15,2.9,2.9,Cash,15,Delivered,660.92
+FD10781,2027-02-20,Ahmedabad,Thali,54,1494.65,69,5.0,6.0,Wallet,21,Cancelled,1180.77
+FD10782,2027-02-21,Delhi,Sandwich,32,202.07,70,4.9,9.4,UPI,20,Delivered,161.66
+FD10783,2027-02-22,Vadodara,Sandwich,52,124.37,41,4.5,14.6,Card,27,Cancelled,90.79
+FD10784,2027-02-23,Bengaluru,Thali,45,1003.47,60,4.1,11.1,UPI,19,Delivered,812.81
+FD10785,2027-02-24,Mumbai,Biryani,24,531.84,22,3.9,13.9,Cash,11,Cancelled,473.34
+FD10786,2027-02-25,Ahmedabad,Sandwich,49,451.73,65,4.7,11.6,UPI,17,Cancelled,374.94
+FD10787,2027-02-26,Surat,South Indian,28,550.42,60,3.2,9.1,Cash,22,Cancelled,429.33
+FD10788,2027-02-27,Vadodara,South Indian,27,473.35,56,3.7,3.3,Wallet,12,Cancelled,416.55
+FD10789,2027-02-28,Vadodara,Chinese,26,162.49,31,4.0,10.2,Wallet,4,Delivered,155.99
+FD10790,2027-03-01,Surat,Thali,31,1460.72,23,3.5,9.5,Wallet,3,Delivered,1416.9
+FD10791,2027-03-02,Jaipur,Chinese,30,424.63,20,3.6,9.2,Cash,27,Delivered,309.98
+FD10792,2027-03-03,Vadodara,Thali,42,1132.96,57,3.3,7.6,UPI,13,Delivered,985.68
+FD10793,2027-03-04,Pune,Dessert,19,1172.38,39,3.9,8.2,UPI,7,Delivered,1090.31
+FD10794,2027-03-05,Bengaluru,Dessert,52,1402.38,53,4.6,5.3,Card,8,Delivered,1290.19
+FD10795,2027-03-06,Ahmedabad,Sandwich,24,162.16,63,3.0,8.0,Cash,24,Delivered,123.24
+FD10796,2027-03-07,Surat,Burger,38,1323.43,74,4.8,3.4,Card,18,Delivered,1085.21
+FD10797,2027-03-08,Pune,Dessert,35,847.57,42,4.2,12.2,Wallet,2,Delivered,830.62
+FD10798,2027-03-09,Surat,Burger,20,992.91,47,4.6,3.2,UPI,4,Delivered,953.19
+FD10799,2027-03-10,Ahmedabad,Dessert,59,1009.37,68,3.9,1.7,Cash,20,Delivered,807.5
+FD10800,2027-03-11,Delhi,Pizza,56,1251.32,51,4.4,6.8,Card,25,Delivered,938.49
+FD10801,2027-03-12,Ahmedabad,Dessert,58,580.1,23,2.5,10.0,Card,17,Delivered,481.48
+FD10802,2027-03-13,Jaipur,Chinese,28,1131.61,32,4.5,6.8,Card,0,Delivered,1131.61
+FD10803,2027-03-14,Ahmedabad,Biryani,56,849.44,70,2.6,4.5,UPI,7,Delivered,789.98
+FD10804,2027-03-15,Ahmedabad,Sandwich,41,1214.88,73,4.7,8.6,UPI,18,Delivered,996.2
+FD10805,2027-03-16,Jaipur,Chinese,36,1486.95,35,5.0,5.5,UPI,16,Delivered,1249.04
+FD10806,2027-03-17,Bengaluru,Biryani,21,396.9,16,3.2,14.0,Cash,16,Delivered,333.4
+FD10807,2027-03-18,Vadodara,South Indian,43,1492.62,72,3.0,13.9,UPI,10,Delivered,1343.36
+FD10808,2027-03-19,Ahmedabad,Chinese,55,243.94,57,4.4,7.8,Cash,30,Delivered,170.76
+FD10809,2027-03-20,Jaipur,South Indian,59,123.2,73,3.1,5.3,Card,1,Delivered,121.97
+FD10810,2027-03-21,Pune,Burger,49,180.94,74,4.7,11.2,Card,5,Delivered,171.89
+FD10811,2027-03-22,Delhi,Burger,56,591.66,52,2.8,1.0,Wallet,21,Delivered,467.41
+FD10812,2027-03-23,Delhi,Pizza,53,993.41,72,2.8,7.4,UPI,13,Delivered,864.27
+FD10813,2027-03-24,Ahmedabad,Dessert,57,215.26,54,4.9,5.4,Card,2,Delivered,210.95
+FD10814,2027-03-25,Bengaluru,Chinese,54,127.82,50,4.2,13.8,UPI,11,Delivered,113.76
+FD10815,2027-03-26,Bengaluru,South Indian,50,1413.19,64,4.6,0.7,Cash,3,Delivered,1370.79
+FD10816,2027-03-27,Pune,Biryani,53,1254.26,74,3.3,8.5,Card,11,Delivered,1116.29
+FD10817,2027-03-28,Ahmedabad,Burger,20,1236.67,57,4.2,11.2,UPI,12,Delivered,1088.27
+FD10818,2027-03-29,Delhi,Dessert,26,1340.51,51,4.0,7.5,Card,1,Delivered,1327.1
+FD10819,2027-03-30,Bengaluru,Burger,25,1086.05,29,4.0,1.7,Card,1,Delivered,1075.19
+FD10820,2027-03-31,Ahmedabad,Biryani,50,264.08,42,4.2,14.6,UPI,14,Delivered,227.11
+FD10821,2027-04-01,Surat,Dessert,23,670.76,32,3.9,8.0,Card,22,Delivered,523.19
+FD10822,2027-04-02,Bengaluru,Dessert,58,1117.95,48,3.6,9.4,Card,28,Delivered,804.92
+FD10823,2027-04-03,Jaipur,South Indian,56,506.86,36,3.2,3.9,Card,16,Delivered,425.76
+FD10824,2027-04-04,Surat,South Indian,21,1068.62,25,4.4,7.5,Card,6,Delivered,1004.5
+FD10825,2027-04-05,Vadodara,Chinese,30,153.81,72,3.1,6.7,Cash,29,Delivered,109.21
+FD10826,2027-04-06,Bengaluru,Chinese,19,542.47,71,4.2,1.6,Card,27,Delivered,396.0
+FD10827,2027-04-07,Delhi,Thali,22,877.8,27,3.1,2.0,Wallet,13,Delivered,763.69
+FD10828,2027-04-08,Mumbai,Sandwich,44,992.28,18,4.1,12.6,Card,11,Cancelled,883.13
+FD10829,2027-04-09,Surat,Thali,49,916.32,36,4.4,4.0,UPI,29,Cancelled,650.59
+FD10830,2027-04-10,Vadodara,Pizza,38,1082.9,21,3.0,3.3,Wallet,16,Delivered,909.64
+FD10831,2027-04-11,Pune,Burger,25,128.4,57,2.6,7.8,Cash,13,Delivered,111.71
+FD10832,2027-04-12,Pune,Chinese,55,259.3,68,2.8,11.6,Wallet,5,Cancelled,246.34
+FD10833,2027-04-13,Delhi,South Indian,25,1319.14,38,4.0,1.4,Wallet,18,Delivered,1081.69
+FD10834,2027-04-14,Bengaluru,Biryani,20,1060.81,18,4.6,8.9,Wallet,23,Delivered,816.82
+FD10835,2027-04-15,Ahmedabad,South Indian,20,275.85,42,2.6,2.2,UPI,5,Delivered,262.06
+FD10836,2027-04-16,Bengaluru,Burger,39,1282.06,29,4.3,1.0,UPI,26,Delivered,948.72
+FD10837,2027-04-17,Delhi,Thali,23,454.28,15,3.4,1.3,UPI,17,Delivered,377.05
+FD10838,2027-04-18,Pune,South Indian,19,780.0,69,3.7,12.6,Cash,23,Cancelled,600.6
+FD10839,2027-04-19,Bengaluru,Sandwich,40,320.37,17,4.8,2.2,UPI,4,Delivered,307.56
+FD10840,2027-04-20,Pune,Pizza,19,1099.95,28,3.3,1.2,UPI,23,Delivered,846.96
+FD10841,2027-04-21,Surat,Burger,55,1040.26,52,3.7,6.8,Wallet,23,Cancelled,801.0
+FD10842,2027-04-22,Vadodara,Thali,34,411.34,64,2.5,12.7,UPI,5,Cancelled,390.77
+FD10843,2027-04-23,Ahmedabad,Sandwich,52,1311.49,71,2.7,4.3,Card,1,Delivered,1298.38
+FD10844,2027-04-24,Surat,Biryani,51,673.8,15,3.1,6.6,UPI,7,Cancelled,626.63
+FD10845,2027-04-25,Pune,Thali,40,523.67,52,2.6,1.1,Cash,14,Delivered,450.36
+FD10846,2027-04-26,Pune,Dessert,47,330.21,52,4.1,7.0,Cash,14,Delivered,283.98
+FD10847,2027-04-27,Mumbai,Sandwich,25,487.31,35,3.6,8.9,Card,10,Delivered,438.58
+FD10848,2027-04-28,Mumbai,Sandwich,39,150.4,62,3.9,8.8,Cash,21,Delivered,118.82
+FD10849,2027-04-29,Surat,Pizza,53,924.9,43,2.9,5.3,Cash,21,Delivered,730.67
+FD10850,2027-04-30,Jaipur,Burger,22,1282.28,19,3.2,5.1,Wallet,23,Delivered,987.36
+FD10851,2027-05-01,Surat,Biryani,30,877.59,63,4.2,2.0,Card,0,Delivered,877.59
+FD10852,2027-05-02,Mumbai,Pizza,46,422.6,24,4.9,5.8,Wallet,17,Delivered,350.76
+FD10853,2027-05-03,Pune,Thali,48,166.46,42,2.6,1.9,Wallet,11,Cancelled,148.15
+FD10854,2027-05-04,Delhi,Pizza,33,416.19,35,4.7,11.6,UPI,11,Delivered,370.41
+FD10855,2027-05-05,Surat,Sandwich,59,694.25,64,3.9,14.5,Card,24,Delivered,527.63
+FD10856,2027-05-06,Pune,Burger,47,1168.26,21,3.9,14.6,UPI,10,Delivered,1051.43
+FD10857,2027-05-07,Delhi,Chinese,33,379.22,17,3.8,13.0,UPI,27,Delivered,276.83
+FD10858,2027-05-08,Delhi,Pizza,29,1113.31,59,2.7,9.2,Wallet,7,Delivered,1035.38
+FD10859,2027-05-09,Mumbai,Dessert,34,1316.37,61,2.7,10.7,Cash,27,Delivered,960.95
+FD10860,2027-05-10,Surat,Pizza,33,746.45,34,4.0,4.6,Card,6,Delivered,701.66
+FD10861,2027-05-11,Bengaluru,Thali,29,1253.58,33,3.4,9.6,Cash,22,Delivered,977.79
+FD10862,2027-05-12,Ahmedabad,Thali,25,885.43,49,4.8,7.1,Wallet,20,Delivered,708.34
+FD10863,2027-05-13,Mumbai,Biryani,37,999.19,18,3.5,7.5,Wallet,1,Delivered,989.2
+FD10864,2027-05-14,Mumbai,Thali,20,846.26,19,2.9,11.5,Wallet,10,Delivered,761.63
+FD10865,2027-05-15,Bengaluru,South Indian,33,759.18,15,4.3,4.6,Wallet,21,Delivered,599.75
+FD10866,2027-05-16,Ahmedabad,Burger,47,443.82,18,3.2,5.1,Wallet,9,Delivered,403.88
+FD10867,2027-05-17,Pune,Burger,40,538.41,26,3.8,13.9,Wallet,2,Delivered,527.64
+FD10868,2027-05-18,Jaipur,Chinese,45,520.16,74,4.2,1.3,Cash,19,Delivered,421.33
+FD10869,2027-05-19,Surat,Chinese,57,897.34,41,4.8,7.5,UPI,28,Delivered,646.08
+FD10870,2027-05-20,Jaipur,Burger,22,285.54,70,4.5,13.7,Cash,9,Cancelled,259.84
+FD10871,2027-05-21,Pune,Dessert,37,1385.17,56,4.2,9.4,Card,27,Delivered,1011.17
+FD10872,2027-05-22,Vadodara,Chinese,57,1114.5,37,4.2,8.4,Cash,26,Delivered,824.73
+FD10873,2027-05-23,Mumbai,Biryani,18,673.99,39,4.9,4.1,Wallet,17,Delivered,559.41
+FD10874,2027-05-24,Ahmedabad,Thali,47,338.9,35,3.2,5.5,Cash,13,Delivered,294.84
+FD10875,2027-05-25,Mumbai,Burger,38,1337.15,72,2.5,12.9,UPI,17,Cancelled,1109.83
+FD10876,2027-05-26,Delhi,Sandwich,37,1256.81,66,3.2,8.6,Card,27,Delivered,917.47
+FD10877,2027-05-27,Mumbai,Chinese,23,1115.98,38,3.0,8.0,Cash,23,Delivered,859.3
+FD10878,2027-05-28,Mumbai,Burger,39,494.73,39,4.2,1.9,UPI,7,Delivered,460.1
+FD10879,2027-05-29,Pune,South Indian,35,675.38,59,4.1,0.7,Cash,9,Delivered,614.6
+FD10880,2027-05-30,Pune,Pizza,25,261.79,69,4.0,14.5,Card,21,Delivered,206.81
+FD10881,2027-05-31,Pune,Thali,56,380.87,60,2.5,6.0,Cash,12,Delivered,335.17
+FD10882,2027-06-01,Jaipur,Burger,49,1200.56,46,4.3,9.2,Wallet,20,Delivered,960.45
+FD10883,2027-06-02,Delhi,Pizza,50,1106.75,69,3.3,1.7,Cash,7,Delivered,1029.28
+FD10884,2027-06-03,Vadodara,Chinese,33,939.01,46,4.2,10.4,UPI,3,Cancelled,910.84
+FD10885,2027-06-04,Vadodara,Pizza,29,1356.1,19,3.9,14.0,Cash,26,Delivered,1003.51
+FD10886,2027-06-05,Pune,Thali,55,924.91,50,3.4,8.8,UPI,3,Delivered,897.16
+FD10887,2027-06-06,Ahmedabad,Burger,51,764.42,60,2.8,2.3,Card,4,Delivered,733.84
+FD10888,2027-06-07,Jaipur,South Indian,31,589.71,56,2.7,8.9,Cash,0,Delivered,589.71
+FD10889,2027-06-08,Bengaluru,Dessert,53,1417.82,63,4.6,11.6,Card,16,Cancelled,1190.97
+FD10890,2027-06-09,Ahmedabad,Chinese,50,234.15,56,4.8,6.4,Card,1,Delivered,231.81
+FD10891,2027-06-10,Surat,Burger,40,1404.62,72,4.1,13.3,Cash,29,Delivered,997.28
+FD10892,2027-06-11,Surat,Thali,19,1260.87,53,2.8,9.9,UPI,7,Delivered,1172.61
+FD10893,2027-06-12,Ahmedabad,Chinese,58,299.3,30,3.5,13.5,Card,6,Delivered,281.34
+FD10894,2027-06-13,Pune,Biryani,38,899.68,47,4.3,9.5,Card,30,Delivered,629.78
+FD10895,2027-06-14,Bengaluru,Pizza,19,1315.84,63,4.4,2.4,Cash,14,Delivered,1131.62
+FD10896,2027-06-15,Bengaluru,Dessert,44,909.1,35,2.8,5.0,Cash,25,Delivered,681.82
+FD10897,2027-06-16,Jaipur,Thali,26,1371.94,23,2.5,3.4,Cash,24,Delivered,1042.67
+FD10898,2027-06-17,Bengaluru,Biryani,18,1421.32,20,4.3,13.7,Cash,4,Delivered,1364.47
+FD10899,2027-06-18,Surat,Sandwich,28,702.89,65,3.4,11.5,Cash,1,Delivered,695.86
+FD10900,2027-06-19,Delhi,Burger,20,640.69,59,3.1,10.3,Wallet,6,Cancelled,602.25
+FD10901,2027-06-20,Pune,South Indian,40,1412.12,49,2.5,4.9,Cash,30,Delivered,988.48
+FD10902,2027-06-21,Bengaluru,Chinese,43,1051.69,53,3.9,3.2,UPI,7,Cancelled,978.07
+FD10903,2027-06-22,Jaipur,Pizza,21,280.11,36,4.6,11.5,Card,27,Delivered,204.48
+FD10904,2027-06-23,Surat,Chinese,35,178.36,55,4.9,7.4,UPI,6,Cancelled,167.66
+FD10905,2027-06-24,Delhi,Dessert,23,899.19,68,3.9,3.8,UPI,29,Delivered,638.42
+FD10906,2027-06-25,Mumbai,Burger,52,1403.64,19,3.8,9.4,Wallet,6,Delivered,1319.42
+FD10907,2027-06-26,Mumbai,Chinese,39,1285.06,56,2.7,1.1,Cash,27,Delivered,938.09
+FD10908,2027-06-27,Delhi,Pizza,60,1052.67,37,3.9,5.2,Card,30,Delivered,736.87
+FD10909,2027-06-28,Surat,Burger,32,311.98,31,3.4,7.3,UPI,13,Delivered,271.42
+FD10910,2027-06-29,Jaipur,Chinese,39,470.84,26,4.0,2.6,Cash,20,Delivered,376.67
+FD10911,2027-06-30,Delhi,South Indian,54,1328.21,37,3.5,14.8,Cash,17,Delivered,1102.41
+FD10912,2027-07-01,Pune,Thali,59,372.27,30,3.1,3.5,Wallet,5,Delivered,353.66
+FD10913,2027-07-02,Pune,Burger,29,504.25,17,2.7,2.4,Wallet,3,Delivered,489.12
+FD10914,2027-07-03,Mumbai,Thali,59,298.85,44,3.3,3.5,Wallet,9,Delivered,271.95
+FD10915,2027-07-04,Bengaluru,Sandwich,55,1053.03,71,2.7,11.7,Card,17,Delivered,874.01
+FD10916,2027-07-05,Jaipur,Burger,35,1422.7,36,2.9,6.7,UPI,11,Delivered,1266.2
+FD10917,2027-07-06,Mumbai,South Indian,52,491.18,23,5.0,8.7,Wallet,15,Delivered,417.5
+FD10918,2027-07-07,Bengaluru,Thali,47,776.06,43,3.6,0.8,Wallet,24,Delivered,589.81
+FD10919,2027-07-08,Bengaluru,Biryani,41,995.39,61,3.8,1.0,Wallet,6,Delivered,935.67
+FD10920,2027-07-09,Vadodara,Pizza,59,1499.26,51,4.7,7.0,UPI,5,Delivered,1424.3
+FD10921,2027-07-10,Pune,Biryani,47,264.64,37,5.0,12.3,UPI,27,Delivered,193.19
+FD10922,2027-07-11,Surat,Chinese,31,808.03,27,4.0,13.3,Wallet,4,Delivered,775.71
+FD10923,2027-07-12,Ahmedabad,South Indian,23,651.47,46,4.5,1.8,Wallet,2,Cancelled,638.44
+FD10924,2027-07-13,Surat,Biryani,20,1314.83,60,3.3,8.3,Cash,11,Delivered,1170.2
+FD10925,2027-07-14,Ahmedabad,Burger,33,776.84,66,3.3,13.7,Wallet,30,Cancelled,543.79
+FD10926,2027-07-15,Delhi,Chinese,24,273.15,61,3.5,6.1,Card,14,Cancelled,234.91
+FD10927,2027-07-16,Pune,Chinese,31,995.51,62,4.2,12.5,Card,9,Delivered,905.91
+FD10928,2027-07-17,Bengaluru,Biryani,26,1183.68,37,4.2,2.4,Wallet,25,Delivered,887.76
+FD10929,2027-07-18,Jaipur,Sandwich,32,123.98,59,3.3,14.1,UPI,19,Delivered,100.42
+FD10930,2027-07-19,Ahmedabad,Biryani,38,1305.36,31,2.8,11.4,Cash,18,Delivered,1070.4
+FD10931,2027-07-20,Surat,Sandwich,52,376.71,69,4.1,14.1,UPI,15,Delivered,320.2
+FD10932,2027-07-21,Bengaluru,South Indian,19,881.86,54,2.8,10.3,Wallet,27,Delivered,643.76
+FD10933,2027-07-22,Ahmedabad,Pizza,44,693.8,35,3.9,5.8,Card,10,Delivered,624.42
+FD10934,2027-07-23,Ahmedabad,Biryani,19,1113.12,16,4.2,14.1,Cash,7,Delivered,1035.2
+FD10935,2027-07-24,Vadodara,Dessert,52,632.2,51,4.3,4.5,UPI,2,Delivered,619.56
+FD10936,2027-07-25,Ahmedabad,Sandwich,35,1320.27,20,4.4,5.3,UPI,22,Delivered,1029.81
+FD10937,2027-07-26,Jaipur,Biryani,31,1128.08,58,4.7,10.7,Wallet,6,Delivered,1060.4
+FD10938,2027-07-27,Pune,Thali,37,1013.84,32,3.7,11.6,Cash,22,Cancelled,790.8
+FD10939,2027-07-28,Jaipur,Burger,35,1218.81,44,4.3,14.0,Card,28,Delivered,877.54
+FD10940,2027-07-29,Mumbai,Dessert,27,1160.55,36,4.0,3.5,Wallet,6,Delivered,1090.92
+FD10941,2027-07-30,Bengaluru,Dessert,42,169.6,68,3.0,12.1,Cash,13,Delivered,147.55
+FD10942,2027-07-31,Pune,Sandwich,19,664.73,47,2.6,11.2,UPI,1,Delivered,658.08
+FD10943,2027-08-01,Vadodara,Thali,42,1404.51,44,3.2,1.4,Wallet,9,Delivered,1278.1
+FD10944,2027-08-02,Pune,Thali,50,293.5,31,3.6,6.1,UPI,18,Delivered,240.67
+FD10945,2027-08-03,Pune,Chinese,53,1137.19,57,4.0,4.6,UPI,25,Delivered,852.89
+FD10946,2027-08-04,Surat,Sandwich,48,1464.94,46,4.6,4.9,Wallet,8,Delivered,1347.74
+FD10947,2027-08-05,Pune,Pizza,31,192.03,56,3.0,14.8,Wallet,15,Delivered,163.23
+FD10948,2027-08-06,Vadodara,Burger,18,1061.43,65,2.8,9.8,Wallet,18,Delivered,870.37
+FD10949,2027-08-07,Jaipur,South Indian,33,766.05,28,4.9,10.9,Wallet,17,Delivered,635.82
+FD10950,2027-08-08,Pune,Dessert,20,919.26,72,2.8,14.7,Wallet,8,Cancelled,845.72
+FD10951,2027-08-09,Delhi,South Indian,52,237.77,24,3.7,6.0,UPI,15,Delivered,202.1
+FD10952,2027-08-10,Bengaluru,Biryani,58,179.35,61,4.0,12.1,Card,12,Delivered,157.83
+FD10953,2027-08-11,Pune,Biryani,23,1040.28,74,3.9,6.8,Card,9,Delivered,946.65
+FD10954,2027-08-12,Bengaluru,South Indian,42,1256.17,65,2.7,13.1,Wallet,24,Delivered,954.69
+FD10955,2027-08-13,Delhi,Biryani,30,1199.18,50,2.6,3.1,UPI,19,Delivered,971.34
+FD10956,2027-08-14,Delhi,Pizza,51,870.45,48,2.8,14.2,Card,13,Delivered,757.29
+FD10957,2027-08-15,Bengaluru,Thali,25,257.82,23,4.0,3.7,Card,11,Delivered,229.46
+FD10958,2027-08-16,Ahmedabad,Biryani,38,1069.5,56,3.9,5.2,Card,24,Cancelled,812.82
+FD10959,2027-08-17,Mumbai,Chinese,51,453.81,42,3.1,11.5,UPI,18,Delivered,372.12
+FD10960,2027-08-18,Surat,Biryani,21,1377.27,25,4.1,6.2,Wallet,6,Delivered,1294.63
+FD10961,2027-08-19,Ahmedabad,Burger,42,1276.81,28,4.6,9.3,Wallet,22,Delivered,995.91
+FD10962,2027-08-20,Ahmedabad,Pizza,32,1098.95,53,2.6,6.9,Wallet,14,Delivered,945.1
+FD10963,2027-08-21,Jaipur,Burger,21,1429.41,69,3.7,11.3,Cash,15,Delivered,1215.0
+FD10964,2027-08-22,Surat,Burger,29,163.36,61,4.2,3.8,Cash,26,Delivered,120.89
+FD10965,2027-08-23,Surat,Chinese,49,1135.96,68,3.1,1.3,Cash,7,Delivered,1056.44
+FD10966,2027-08-24,Ahmedabad,Pizza,49,575.74,33,3.3,4.8,UPI,9,Delivered,523.92
+FD10967,2027-08-25,Pune,Pizza,45,1370.37,68,4.0,7.4,Card,30,Delivered,959.26
+FD10968,2027-08-26,Jaipur,Sandwich,30,488.01,29,4.7,2.9,Card,3,Cancelled,473.37
+FD10969,2027-08-27,Jaipur,Pizza,48,1120.3,42,4.5,5.6,UPI,18,Delivered,918.65
+FD10970,2027-08-28,Delhi,Pizza,31,1331.15,38,4.0,6.3,UPI,18,Delivered,1091.54
+FD10971,2027-08-29,Vadodara,Pizza,37,177.49,22,4.3,1.3,Wallet,30,Delivered,124.24
+FD10972,2027-08-30,Surat,Chinese,35,668.75,57,3.4,9.0,Wallet,27,Delivered,488.19
+FD10973,2027-08-31,Ahmedabad,Biryani,46,1171.99,23,4.1,13.3,Cash,20,Delivered,937.59
+FD10974,2027-09-01,Delhi,Sandwich,23,747.79,61,3.7,2.7,Cash,26,Delivered,553.36
+FD10975,2027-09-02,Bengaluru,Burger,49,488.81,47,3.0,9.2,UPI,14,Delivered,420.38
+FD10976,2027-09-03,Mumbai,Pizza,46,423.33,47,4.3,10.1,Cash,13,Delivered,368.3
+FD10977,2027-09-04,Vadodara,Dessert,60,301.5,33,3.9,6.6,Card,0,Delivered,301.5
+FD10978,2027-09-05,Vadodara,Biryani,19,1302.84,17,3.4,10.7,UPI,15,Delivered,1107.41
+FD10979,2027-09-06,Vadodara,Biryani,40,913.99,24,4.8,6.5,UPI,9,Delivered,831.73
+FD10980,2027-09-07,Jaipur,Burger,36,225.41,54,2.6,7.8,Card,18,Delivered,184.84
+FD10981,2027-09-08,Bengaluru,Chinese,48,647.96,61,3.3,0.6,Wallet,29,Delivered,460.05
+FD10982,2027-09-09,Vadodara,South Indian,22,627.47,56,2.6,10.5,Wallet,21,Delivered,495.7
+FD10983,2027-09-10,Bengaluru,South Indian,36,370.8,15,4.4,10.1,Card,2,Cancelled,363.38
+FD10984,2027-09-11,Pune,Biryani,51,721.0,43,4.3,1.1,Card,4,Delivered,692.16
+FD10985,2027-09-12,Vadodara,Thali,27,578.3,64,3.3,5.8,Cash,8,Cancelled,532.04
+FD10986,2027-09-13,Mumbai,Thali,42,591.69,48,4.2,14.7,UPI,17,Delivered,491.1
+FD10987,2027-09-14,Bengaluru,Burger,19,1139.86,65,3.5,6.6,Cash,10,Cancelled,1025.87
+FD10988,2027-09-15,Bengaluru,South Indian,28,428.1,27,4.4,7.8,Card,15,Cancelled,363.88
+FD10989,2027-09-16,Mumbai,Biryani,48,1005.77,68,3.6,13.7,Cash,1,Delivered,995.71
+FD10990,2027-09-17,Vadodara,Chinese,32,907.5,15,3.5,10.9,Card,11,Cancelled,807.68
+FD10991,2027-09-18,Mumbai,South Indian,26,903.97,48,4.8,8.9,Cash,21,Delivered,714.14
+FD10992,2027-09-19,Bengaluru,Biryani,40,1034.95,43,3.1,12.1,Cash,5,Delivered,983.2
+FD10993,2027-09-20,Mumbai,Biryani,36,876.77,62,2.8,13.0,Wallet,10,Delivered,789.09
+FD10994,2027-09-21,Bengaluru,Pizza,26,1333.37,61,4.0,7.1,Card,26,Cancelled,986.69
+FD10995,2027-09-22,Bengaluru,Chinese,52,1052.3,27,4.9,7.4,Cash,7,Cancelled,978.64
+FD10996,2027-09-23,Pune,Pizza,38,874.81,62,3.4,6.1,UPI,11,Delivered,778.58
+FD10997,2027-09-24,Ahmedabad,Burger,26,1265.07,63,2.7,14.5,Cash,28,Cancelled,910.85
+FD10998,2027-09-25,Bengaluru,Pizza,45,956.48,67,3.3,10.6,Cash,26,Delivered,707.8
+FD10999,2027-09-26,Vadodara,Dessert,24,521.78,43,3.8,1.7,UPI,29,Delivered,370.46
+FD11000,2027-09-27,Delhi,Pizza,33,405.79,53,2.9,13.0,Card,1,Delivered,401.73
